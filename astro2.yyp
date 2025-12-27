@@ -37,11 +37,14 @@
   "resources":[
     {"id":{"name":"obj_astrodude","path":"objects/obj_astrodude/obj_astrodude.yy",},},
     {"id":{"name":"obj_boss","path":"objects/obj_boss/obj_boss.yy",},},
+    {"id":{"name":"obj_menu","path":"objects/obj_menu/obj_menu.yy",},},
     {"id":{"name":"rm_bunny_ball","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},},
     {"id":{"name":"rm_desert_jungle","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},},
     {"id":{"name":"rm_ice_cave","path":"rooms/rm_ice_cave/rm_ice_cave.yy",},},
+    {"id":{"name":"rm_main_menu","path":"rooms/rm_main_menu/rm_main_menu.yy",},},
     {"id":{"name":"spr_astrodude","path":"sprites/spr_astrodude/spr_astrodude.yy",},},
     {"id":{"name":"spr_boss_placeholder","path":"sprites/spr_boss_placeholder/spr_boss_placeholder.yy",},},
+    {"id":{"name":"spr_menu_bg","path":"sprites/spr_menu_bg/spr_menu_bg.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
@@ -49,6 +52,7 @@
     {"roomId":{"name":"rm_desert_jungle","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},},
     {"roomId":{"name":"rm_ice_cave","path":"rooms/rm_ice_cave/rm_ice_cave.yy",},},
     {"roomId":{"name":"rm_bunny_ball","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},},
+    {"roomId":{"name":"rm_main_menu","path":"rooms/rm_main_menu/rm_main_menu.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

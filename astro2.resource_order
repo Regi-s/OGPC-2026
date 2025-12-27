@@ -17,8 +17,11 @@
   ],
   "ResourceOrderSettings":[
     {"name":"obj_boss","order":1,"path":"objects/obj_boss/obj_boss.yy",},
+    {"name":"obj_menu","order":2,"path":"objects/obj_menu/obj_menu.yy",},
     {"name":"rm_bunny_ball","order":2,"path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},
     {"name":"rm_ice_cave","order":1,"path":"rooms/rm_ice_cave/rm_ice_cave.yy",},
+    {"name":"rm_main_menu","order":3,"path":"rooms/rm_main_menu/rm_main_menu.yy",},
     {"name":"spr_boss_placeholder","order":1,"path":"sprites/spr_boss_placeholder/spr_boss_placeholder.yy",},
+    {"name":"spr_menu_bg","order":2,"path":"sprites/spr_menu_bg/spr_menu_bg.yy",},
   ],
 }
