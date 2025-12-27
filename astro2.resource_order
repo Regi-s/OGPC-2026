@@ -16,8 +16,9 @@
     {"name":"Timelines","order":6,"path":"folders/Timelines.yy",},
   ],
   "ResourceOrderSettings":[
+    {"name":"obj_boss","order":1,"path":"objects/obj_boss/obj_boss.yy",},
     {"name":"rm_bunny_ball","order":2,"path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},
     {"name":"rm_ice_cave","order":1,"path":"rooms/rm_ice_cave/rm_ice_cave.yy",},
-    {"name":"tile","order":1,"path":"sprites/tile/tile.yy",},
+    {"name":"spr_boss_placeholder","order":1,"path":"sprites/spr_boss_placeholder/spr_boss_placeholder.yy",},
   ],
 }

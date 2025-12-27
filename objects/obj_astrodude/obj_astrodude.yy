@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":true,
   "spriteId":{
-    "name":"astrodude",
-    "path":"sprites/astrodude/astrodude.yy",
+    "name":"spr_astrodude",
+    "path":"sprites/spr_astrodude/spr_astrodude.yy",
   },
   "spriteMaskId":null,
   "visible":true,
