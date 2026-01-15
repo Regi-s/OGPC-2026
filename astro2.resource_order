@@ -17,8 +17,12 @@
     {"name":"Timelines","order":8,"path":"folders/Timelines.yy",},
   ],
   "ResourceOrderSettings":[
+    {"name":"Orock_dude","order":1,"path":"objects/Orock_dude/Orock_dude.yy",},
+    {"name":"Otile","order":2,"path":"objects/Otile/Otile.yy",},
     {"name":"bunny_ball","order":2,"path":"rooms/bunny_ball/bunny_ball.yy",},
     {"name":"ice_cave","order":1,"path":"rooms/ice_cave/ice_cave.yy",},
-    {"name":"tile","order":1,"path":"sprites/tile/tile.yy",},
+    {"name":"Sastrodudestill","order":3,"path":"sprites/Sastrodudestill/Sastrodudestill.yy",},
+    {"name":"Srock_dude","order":2,"path":"sprites/Srock_dude/Srock_dude.yy",},
+    {"name":"Stile","order":1,"path":"sprites/Stile/Stile.yy",},
   ],
 }
