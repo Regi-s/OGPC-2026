@@ -35,21 +35,8 @@
   },
   "name":"astro2",
   "resources":[
-<<<<<<< HEAD
-    {"id":{"name":"Oastrodude","path":"objects/Oastrodude/Oastrodude.yy",},},
-    {"id":{"name":"Orock_dude","path":"objects/Orock_dude/Orock_dude.yy",},},
-    {"id":{"name":"Otile","path":"objects/Otile/Otile.yy",},},
-    {"id":{"name":"bunny_ball","path":"rooms/bunny_ball/bunny_ball.yy",},},
-    {"id":{"name":"Desert_jungle","path":"rooms/Desert_jungle/Desert_jungle.yy",},},
-    {"id":{"name":"ice_cave","path":"rooms/ice_cave/ice_cave.yy",},},
-    {"id":{"name":"Sastrodude","path":"sprites/Sastrodude/Sastrodude.yy",},},
-    {"id":{"name":"Sastrodudestill","path":"sprites/Sastrodudestill/Sastrodudestill.yy",},},
-    {"id":{"name":"Srock_dude","path":"sprites/Srock_dude/Srock_dude.yy",},},
-    {"id":{"name":"Stile","path":"sprites/Stile/Stile.yy",},},
-=======
     {"id":{"name":"obj_astrodude","path":"objects/obj_astrodude/obj_astrodude.yy",},},
     {"id":{"name":"obj_boss","path":"objects/obj_boss/obj_boss.yy",},},
-    {"id":{"name":"obj_ground_temp","path":"objects/obj_ground_temp/obj_ground_temp.yy",},},
     {"id":{"name":"obj_menu","path":"objects/obj_menu/obj_menu.yy",},},
     {"id":{"name":"rm_bunny_ball","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},},
     {"id":{"name":"rm_desert_jungle","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},},
@@ -57,10 +44,7 @@
     {"id":{"name":"rm_main_menu","path":"rooms/rm_main_menu/rm_main_menu.yy",},},
     {"id":{"name":"spr_astrodude","path":"sprites/spr_astrodude/spr_astrodude.yy",},},
     {"id":{"name":"spr_boss_placeholder","path":"sprites/spr_boss_placeholder/spr_boss_placeholder.yy",},},
-    {"id":{"name":"spr_ground_temp","path":"sprites/spr_ground_temp/spr_ground_temp.yy",},},
     {"id":{"name":"spr_menu_bg","path":"sprites/spr_menu_bg/spr_menu_bg.yy",},},
-    {"id":{"name":"Sprite5","path":"sprites/Sprite5/Sprite5.yy",},},
->>>>>>> refs/remotes/origin/main
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
