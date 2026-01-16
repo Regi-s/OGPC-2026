@@ -1,6 +1,10 @@
 {
   "$GMSprite":"v2",
+<<<<<<<< HEAD:sprites/Sastrodude/Sastrodude.yy
   "%Name":"Sastrodude",
+========
+  "%Name":"spr_astrodude",
+>>>>>>>> refs/remotes/origin/main:sprites/spr_astrodude/spr_astrodude.yy
   "bboxMode":0,
   "bbox_bottom":83,
   "bbox_left":31,
@@ -26,6 +30,7 @@
   "layers":[
     {"$GMImageLayer":"","%Name":"1a36bd33-3ef7-4a35-a090-f6ea267e1049","blendMode":0,"displayName":"default","isLocked":false,"name":"1a36bd33-3ef7-4a35-a090-f6ea267e1049","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
+<<<<<<<< HEAD:sprites/Sastrodude/Sastrodude.yy
   "name":"Sastrodude",
   "nineSlice":{
     "$GMNineSliceData":"",
@@ -48,6 +53,11 @@
     "top":0,
   },
   "origin":4,
+========
+  "name":"spr_astrodude",
+  "nineSlice":null,
+  "origin":0,
+>>>>>>>> refs/remotes/origin/main:sprites/spr_astrodude/spr_astrodude.yy
   "parent":{
     "name":"Sprites",
     "path":"folders/Sprites.yy",
@@ -57,7 +67,11 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
+<<<<<<<< HEAD:sprites/Sastrodude/Sastrodude.yy
     "%Name":"Sastrodude",
+========
+    "%Name":"spr_astrodude",
+>>>>>>>> refs/remotes/origin/main:sprites/spr_astrodude/spr_astrodude.yy
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -81,7 +95,11 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
+<<<<<<<< HEAD:sprites/Sastrodude/Sastrodude.yy
     "name":"Sastrodude",
+========
+    "name":"spr_astrodude",
+>>>>>>>> refs/remotes/origin/main:sprites/spr_astrodude/spr_astrodude.yy
     "playback":1,
     "playbackSpeed":7.0,
     "playbackSpeedType":0,
@@ -95,6 +113,7 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+<<<<<<<< HEAD:sprites/Sastrodude/Sastrodude.yy
                 "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d75039bf-ea01-4461-a95e-9d199838fa28","path":"sprites/Sastrodude/Sastrodude.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"b17e0aa7-3596-4759-8fd7-9b54f983d054","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
@@ -111,6 +130,24 @@
               },"Disabled":false,"id":"e302beba-1ee9-43f6-82de-7ebf54109570","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
                 "0":{"$SpriteFrameKeyframe":"","Id":{"name":"44a9d0c0-6a98-4c2e-a07d-27f5b248b3ae","path":"sprites/Sastrodude/Sastrodude.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+========
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"d75039bf-ea01-4461-a95e-9d199838fa28","path":"sprites/spr_astrodude/spr_astrodude.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"b17e0aa7-3596-4759-8fd7-9b54f983d054","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"365df972-9e77-44a7-bb72-cc33d948e130","path":"sprites/spr_astrodude/spr_astrodude.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"ebd6e6b8-1ef3-454c-84ca-ba971c9b6240","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"46ee6555-33fe-410b-a297-0cd9613376a7","path":"sprites/spr_astrodude/spr_astrodude.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"7a378eb8-9bea-417d-a967-8a56afda8f4b","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0bb4d67e-fcc2-49c3-8578-33cff080b4fe","path":"sprites/spr_astrodude/spr_astrodude.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"d811cbf4-9340-4b54-ad79-b7a98c9f89db","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"552c6b2a-9ee3-47c3-93d8-5675462825c9","path":"sprites/spr_astrodude/spr_astrodude.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"e302beba-1ee9-43f6-82de-7ebf54109570","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"44a9d0c0-6a98-4c2e-a07d-27f5b248b3ae","path":"sprites/spr_astrodude/spr_astrodude.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+>>>>>>>> refs/remotes/origin/main:sprites/spr_astrodude/spr_astrodude.yy
               },"Disabled":false,"id":"4815c016-24fc-4d09-a3d2-9e52d8a5e6cd","IsCreationKey":false,"Key":5.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
