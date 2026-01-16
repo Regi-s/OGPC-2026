@@ -1,40 +1,4 @@
 {
-  "FolderOrderSettings":[
-    {"name":"Animation Curves","order":9,"path":"folders/Animation Curves.yy",},
-    {"name":"Extensions","order":11,"path":"folders/Extensions.yy",},
-    {"name":"Fonts","order":5,"path":"folders/Fonts.yy",},
-    {"name":"Notes","order":10,"path":"folders/Notes.yy",},
-    {"name":"Objects","order":14,"path":"folders/Objects.yy",},
-    {"name":"Particle Systems","order":12,"path":"folders/Particle Systems.yy",},
-    {"name":"Paths","order":13,"path":"folders/Paths.yy",},
-    {"name":"Rooms","order":7,"path":"folders/Rooms.yy",},
-    {"name":"Scripts","order":3,"path":"folders/Scripts.yy",},
-    {"name":"Sequences","order":8,"path":"folders/Sequences.yy",},
-    {"name":"Shaders","order":4,"path":"folders/Shaders.yy",},
-    {"name":"Sounds","order":2,"path":"folders/Sounds.yy",},
-    {"name":"Tile Sets","order":1,"path":"folders/Tile Sets.yy",},
-    {"name":"Timelines","order":6,"path":"folders/Timelines.yy",},
-  ],
-  "ResourceOrderSettings":[
-<<<<<<< HEAD
-    {"name":"Orock_dude","order":1,"path":"objects/Orock_dude/Orock_dude.yy",},
-    {"name":"Otile","order":2,"path":"objects/Otile/Otile.yy",},
-    {"name":"bunny_ball","order":2,"path":"rooms/bunny_ball/bunny_ball.yy",},
-    {"name":"ice_cave","order":1,"path":"rooms/ice_cave/ice_cave.yy",},
-    {"name":"Sastrodudestill","order":3,"path":"sprites/Sastrodudestill/Sastrodudestill.yy",},
-    {"name":"Srock_dude","order":2,"path":"sprites/Srock_dude/Srock_dude.yy",},
-    {"name":"Stile","order":1,"path":"sprites/Stile/Stile.yy",},
-=======
-    {"name":"obj_boss","order":1,"path":"objects/obj_boss/obj_boss.yy",},
-    {"name":"obj_ground_temp","order":3,"path":"objects/obj_ground_temp/obj_ground_temp.yy",},
-    {"name":"obj_menu","order":2,"path":"objects/obj_menu/obj_menu.yy",},
-    {"name":"rm_bunny_ball","order":2,"path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},
-    {"name":"rm_ice_cave","order":1,"path":"rooms/rm_ice_cave/rm_ice_cave.yy",},
-    {"name":"rm_main_menu","order":3,"path":"rooms/rm_main_menu/rm_main_menu.yy",},
-    {"name":"spr_boss_placeholder","order":1,"path":"sprites/spr_boss_placeholder/spr_boss_placeholder.yy",},
-    {"name":"spr_ground_temp","order":3,"path":"sprites/spr_ground_temp/spr_ground_temp.yy",},
-    {"name":"spr_menu_bg","order":2,"path":"sprites/spr_menu_bg/spr_menu_bg.yy",},
-    {"name":"Sprite5","order":15,"path":"sprites/Sprite5/Sprite5.yy",},
->>>>>>> refs/remotes/origin/main
-  ],
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[],
 }
