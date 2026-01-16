@@ -19,9 +19,6 @@
   "height":64,
   "HTile":false,
   "layers":[
-    {"$GMImageFolderLayer":"","%Name":"9fa26f5c-b528-40f8-a3be-1d44f636c86d","blendMode":0,"displayName":"Layer Group 1","isLocked":false,"layers":[
-        {"$GMImageLayer":"","%Name":"8e4bedcb-98b5-47dc-9959-624ce142e956","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"8e4bedcb-98b5-47dc-9959-624ce142e956","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
-      ],"name":"9fa26f5c-b528-40f8-a3be-1d44f636c86d","opacity":100.0,"resourceType":"GMImageFolderLayer","resourceVersion":"2.0","visible":true,},
     {"$GMImageLayer":"","%Name":"78b13fed-8d6b-40d3-9496-19b5426e44d8","blendMode":0,"displayName":"default","isLocked":false,"name":"78b13fed-8d6b-40d3-9496-19b5426e44d8","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_menu_bg",
