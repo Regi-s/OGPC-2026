@@ -35,6 +35,7 @@
   },
   "name":"astro2",
   "resources":[
+    {"id":{"name":"main_menu_text","path":"fonts/main_menu_text/main_menu_text.yy",},},
     {"id":{"name":"obj_astrodude","path":"objects/obj_astrodude/obj_astrodude.yy",},},
     {"id":{"name":"obj_boss","path":"objects/obj_boss/obj_boss.yy",},},
     {"id":{"name":"obj_ground_temp","path":"objects/obj_ground_temp/obj_ground_temp.yy",},},
