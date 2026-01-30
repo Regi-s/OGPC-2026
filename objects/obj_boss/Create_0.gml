@@ -1,0 +1,1 @@
+brenda = sprite_index
