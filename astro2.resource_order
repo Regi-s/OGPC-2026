@@ -3,8 +3,11 @@
     {"name":"Particle Systems","order":4,"path":"folders/Objects/Particle Systems.yy",},
   ],
   "ResourceOrderSettings":[
+    {"name":"play","order":1,"path":"fonts/play/play.yy",},
+    {"name":"big_button","order":5,"path":"objects/big_button/big_button.yy",},
     {"name":"obj_boss","order":2,"path":"objects/obj_boss/obj_boss.yy",},
     {"name":"obj_ground_temp","order":3,"path":"objects/obj_ground_temp/obj_ground_temp.yy",},
     {"name":"obj_menu","order":1,"path":"objects/obj_menu/obj_menu.yy",},
+    {"name":"play_button","order":1,"path":"sprites/play_button/play_button.yy",},
   ],
 }
