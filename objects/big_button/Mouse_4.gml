@@ -1,0 +1,1 @@
+script_execute(scr_play_game_button);
