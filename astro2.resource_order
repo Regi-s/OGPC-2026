@@ -4,7 +4,6 @@
   ],
   "ResourceOrderSettings":[
     {"name":"play","order":1,"path":"fonts/play/play.yy",},
-    {"name":"big_button","order":5,"path":"objects/big_button/big_button.yy",},
     {"name":"obj_boss","order":2,"path":"objects/obj_boss/obj_boss.yy",},
     {"name":"obj_controller","order":7,"path":"objects/obj_controller/obj_controller.yy",},
     {"name":"obj_enemy_parent","order":6,"path":"objects/obj_enemy_parent/obj_enemy_parent.yy",},

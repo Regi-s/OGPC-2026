@@ -10,8 +10,8 @@
   "name":"big_button",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Particle Systems",
+    "path":"folders/Objects/Particle Systems.yy",
   },
   "parentObjectId":null,
   "persistent":false,

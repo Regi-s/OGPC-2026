@@ -1,1 +1,1 @@
-script_execute(scr_play_game_button);
+room_goto(rm_desert_jungle);
