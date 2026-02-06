@@ -17,6 +17,7 @@
   ],
   "ResourceOrderSettings":[
     {"name":"play","order":1,"path":"fonts/play/play.yy",},
+    {"name":"big_button","order":5,"path":"objects/big_button/big_button.yy",},
     {"name":"obj_boss","order":2,"path":"objects/obj_boss/obj_boss.yy",},
     {"name":"obj_bunny_wall","order":8,"path":"objects/obj_bunny_wall/obj_bunny_wall.yy",},
     {"name":"obj_controller","order":7,"path":"objects/obj_controller/obj_controller.yy",},
