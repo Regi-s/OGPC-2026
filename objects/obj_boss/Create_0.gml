@@ -1,9 +1,7 @@
-target_x = x;
-target_y = y;
-hsp = 0
-vsp = 0
-grv = 0
-
-alarm[0] = 60;
-
-//tilemap = layer_tilemap_get_id;
+vsp = 0;
+owner = obj_boss
+grv = 0.1;
+walksp = 4;
+hsp = walksp;
+countdownrate = 105;
+countdown = countdownrate;
