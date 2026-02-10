@@ -25,6 +25,7 @@
     {"name":"obj_ground_temp","order":3,"path":"objects/obj_ground_temp/obj_ground_temp.yy",},
     {"name":"obj_icicle","order":10,"path":"objects/obj_icicle/obj_icicle.yy",},
     {"name":"obj_menu","order":1,"path":"objects/obj_menu/obj_menu.yy",},
+    {"name":"play_button_purple","order":16,"path":"sprites/play_button_purple/play_button_purple.yy",},
     {"name":"play_button","order":6,"path":"sprites/play_button/play_button.yy",},
     {"name":"Sastrodude","order":2,"path":"sprites/Sastrodude/Sastrodude.yy",},
     {"name":"spr_astrodude","order":1,"path":"sprites/spr_astrodude/spr_astrodude.yy",},
