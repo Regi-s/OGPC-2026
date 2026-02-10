@@ -1,1 +1,1 @@
-image_index = 1;
+mask_index = play_button_purple;

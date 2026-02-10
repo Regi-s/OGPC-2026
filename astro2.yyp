@@ -50,7 +50,6 @@
     {"id":{"name":"rm_desert_jungle","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},},
     {"id":{"name":"rm_ice_cave","path":"rooms/rm_ice_cave/rm_ice_cave.yy",},},
     {"id":{"name":"rm_main_menu","path":"rooms/rm_main_menu/rm_main_menu.yy",},},
-    {"id":{"name":"scr_play_game_button","path":"scripts/scr_play_game_button/scr_play_game_button.yy",},},
     {"id":{"name":"play_button_purple","path":"sprites/play_button_purple/play_button_purple.yy",},},
     {"id":{"name":"play_button","path":"sprites/play_button/play_button.yy",},},
     {"id":{"name":"Sastrodude","path":"sprites/Sastrodude/Sastrodude.yy",},},

@@ -1,1 +1,1 @@
-image_index = 0;
+mask_index = play_button;
