@@ -1,1 +1,1 @@
-mask_index = play_button_purple;
+sprite_index = play_button_purple;

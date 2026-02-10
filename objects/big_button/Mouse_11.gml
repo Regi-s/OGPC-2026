@@ -1,1 +1,1 @@
-mask_index = play_button;
+sprite_index = play_button;
