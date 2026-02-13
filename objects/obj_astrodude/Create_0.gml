@@ -1,5 +1,5 @@
 hsp = 0
 vsp = 0
-grv = 0.4
-walksp = 2
+grv = 1.11111111
+walksp = 4
 canjump = 0

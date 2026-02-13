@@ -28,6 +28,8 @@
     {"name":"play_button_purple","order":16,"path":"sprites/play_button_purple/play_button_purple.yy",},
     {"name":"play_button","order":6,"path":"sprites/play_button/play_button.yy",},
     {"name":"Sastrodude","order":2,"path":"sprites/Sastrodude/Sastrodude.yy",},
+    {"name":"Splayerstill","order":18,"path":"sprites/Splayerstill/Splayerstill.yy",},
+    {"name":"Splayerwalk","order":17,"path":"sprites/Splayerwalk/Splayerwalk.yy",},
     {"name":"spr_astrodude","order":1,"path":"sprites/spr_astrodude/spr_astrodude.yy",},
     {"name":"spr_boss_placeholder","order":5,"path":"sprites/spr_boss_placeholder/spr_boss_placeholder.yy",},
     {"name":"spr_bunny_wall","order":13,"path":"sprites/spr_bunny_wall/spr_bunny_wall.yy",},
