@@ -77,10 +77,10 @@
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
     {"roomId":{"name":"rm_main_menu","path":"rooms/rm_main_menu/rm_main_menu.yy",},},
+    {"roomId":{"name":"rm_settings","path":"rooms/rm_settings/rm_settings.yy",},},
     {"roomId":{"name":"rm_desert_jungle","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},},
     {"roomId":{"name":"rm_ice_cave","path":"rooms/rm_ice_cave/rm_ice_cave.yy",},},
     {"roomId":{"name":"rm_bunny_ball","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},},
-    {"roomId":{"name":"rm_settings","path":"rooms/rm_settings/rm_settings.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
