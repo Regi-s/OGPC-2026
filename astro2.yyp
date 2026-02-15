@@ -16,7 +16,7 @@
     {"$GMFolder":"","%Name":"Notes","folderPath":"folders/Notes.yy","name":"Notes","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Particle Systems","folderPath":"folders/Objects/Particle Systems.yy","name":"Particle Systems","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"Paths","folderPath":"folders/Paths.yy","name":"Paths","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Paths","folderPath":"folders/Rooms/Paths.yy","name":"Paths","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Scripts","folderPath":"folders/Scripts.yy","name":"Scripts","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Sequences","folderPath":"folders/Sequences.yy","name":"Sequences","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -37,6 +37,7 @@
   "resources":[
     {"id":{"name":"main_menu_text","path":"fonts/main_menu_text/main_menu_text.yy",},},
     {"id":{"name":"play","path":"fonts/play/play.yy",},},
+    {"id":{"name":"settings_text","path":"fonts/settings_text/settings_text.yy",},},
     {"id":{"name":"big_button","path":"objects/big_button/big_button.yy",},},
     {"id":{"name":"obj_astrodude","path":"objects/obj_astrodude/obj_astrodude.yy",},},
     {"id":{"name":"obj_boss_wall","path":"objects/obj_boss_wall/obj_boss_wall.yy",},},
@@ -51,6 +52,7 @@
     {"id":{"name":"rm_desert_jungle","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},},
     {"id":{"name":"rm_ice_cave","path":"rooms/rm_ice_cave/rm_ice_cave.yy",},},
     {"id":{"name":"rm_main_menu","path":"rooms/rm_main_menu/rm_main_menu.yy",},},
+    {"id":{"name":"rm_settings","path":"rooms/rm_settings/rm_settings.yy",},},
     {"id":{"name":"play_button_purple","path":"sprites/play_button_purple/play_button_purple.yy",},},
     {"id":{"name":"play_button","path":"sprites/play_button/play_button.yy",},},
     {"id":{"name":"Sastrodude","path":"sprites/Sastrodude/Sastrodude.yy",},},
@@ -78,6 +80,7 @@
     {"roomId":{"name":"rm_desert_jungle","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},},
     {"roomId":{"name":"rm_ice_cave","path":"rooms/rm_ice_cave/rm_ice_cave.yy",},},
     {"roomId":{"name":"rm_bunny_ball","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},},
+    {"roomId":{"name":"rm_settings","path":"rooms/rm_settings/rm_settings.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
