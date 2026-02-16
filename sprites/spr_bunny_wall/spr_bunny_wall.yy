@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"spr_bunny_wall",
   "bboxMode":0,
-  "bbox_bottom":59,
+  "bbox_bottom":767,
   "bbox_left":0,
-  "bbox_right":59,
+  "bbox_right":767,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -17,7 +17,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":60,
+  "height":768,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"29d0e228-7af9-4efa-8810-2b171d48d58a","blendMode":0,"displayName":"default","isLocked":false,"name":"29d0e228-7af9-4efa-8810-2b171d48d58a","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -90,5 +90,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":60,
+  "width":768,
 }
