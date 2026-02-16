@@ -16,8 +16,10 @@
     {"name":"Timelines","order":13,"path":"folders/Timelines.yy",},
   ],
   "ResourceOrderSettings":[
+    {"name":"controls_text","order":4,"path":"fonts/controls_text/controls_text.yy",},
     {"name":"play","order":1,"path":"fonts/play/play.yy",},
     {"name":"settings_text","order":2,"path":"fonts/settings_text/settings_text.yy",},
+    {"name":"volume_text","order":3,"path":"fonts/volume_text/volume_text.yy",},
     {"name":"big_button","order":5,"path":"objects/big_button/big_button.yy",},
     {"name":"obj_boss_wall","order":8,"path":"objects/obj_boss_wall/obj_boss_wall.yy",},
     {"name":"obj_boss","order":2,"path":"objects/obj_boss/obj_boss.yy",},
