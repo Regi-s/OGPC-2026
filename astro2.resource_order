@@ -17,6 +17,7 @@
   ],
   "ResourceOrderSettings":[
     {"name":"controls_text","order":4,"path":"fonts/controls_text/controls_text.yy",},
+    {"name":"credits_button_text","order":7,"path":"fonts/credits_button_text/credits_button_text.yy",},
     {"name":"credits1","order":5,"path":"fonts/credits1/credits1.yy",},
     {"name":"credits2","order":6,"path":"fonts/credits2/credits2.yy",},
     {"name":"play","order":1,"path":"fonts/play/play.yy",},
