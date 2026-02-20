@@ -58,3 +58,5 @@ if (place_meeting(x,y+vsp,obj_ground_temp))
 	vsp = 0;
 }
 y = y + vsp;
+
+if !(hsp = 0) image_xscale = -1 else image_xscale = 1;
