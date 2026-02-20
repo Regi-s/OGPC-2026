@@ -41,6 +41,7 @@
     {"id":{"name":"credits_button_text","path":"fonts/credits_button_text/credits_button_text.yy",},},
     {"id":{"name":"credits1","path":"fonts/credits1/credits1.yy",},},
     {"id":{"name":"credits2","path":"fonts/credits2/credits2.yy",},},
+    {"id":{"name":"menu_text","path":"fonts/menu_text/menu_text.yy",},},
     {"id":{"name":"play","path":"fonts/play/play.yy",},},
     {"id":{"name":"settings_text","path":"fonts/settings_text/settings_text.yy",},},
     {"id":{"name":"volume_text","path":"fonts/volume_text/volume_text.yy",},},
