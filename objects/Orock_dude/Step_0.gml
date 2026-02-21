@@ -1,4 +1,8 @@
-var move = 1 - 2
+var move = 1
+if (place_meeting(-1,y,obj_ground_temp)){
+	var move = 1
+}
+
 hsp = move * walksp;
 
 if(move) 
