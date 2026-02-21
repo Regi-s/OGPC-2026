@@ -1,9 +1,12 @@
 {
   "$GMObject":"",
-  "%Name":"Orock_dude",
-  "eventList":[],
+  "%Name":"ORock_dude",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
-  "name":"Orock_dude",
+  "name":"ORock_dude",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -28,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Srock_dude",
-    "path":"sprites/Srock_dude/Srock_dude.yy",
+    "name":"spr_rock_dude",
+    "path":"sprites/spr_rock_dude/spr_rock_dude.yy",
   },
   "spriteMaskId":null,
   "visible":true,

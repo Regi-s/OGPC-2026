@@ -1,7 +1,7 @@
 {
   "$GMSprite":"v2",
   "%Name":"spr_astrodude",
-  "bboxMode":0,
+  "bboxMode":2,
   "bbox_bottom":83,
   "bbox_left":31,
   "bbox_right":80,
@@ -28,7 +28,7 @@
   ],
   "name":"spr_astrodude",
   "nineSlice":null,
-  "origin":0,
+  "origin":4,
   "parent":{
     "name":"Sprites",
     "path":"folders/Sprites.yy",
@@ -64,7 +64,7 @@
     },
     "name":"spr_astrodude",
     "playback":1,
-    "playbackSpeed":7.0,
+    "playbackSpeed":4.0,
     "playbackSpeedType":0,
     "resourceType":"GMSequence",
     "resourceVersion":"2.0",

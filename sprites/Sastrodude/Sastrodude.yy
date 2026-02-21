@@ -1,7 +1,7 @@
 {
   "$GMSprite":"v2",
   "%Name":"Sastrodude",
-  "bboxMode":0,
+  "bboxMode":2,
   "bbox_bottom":83,
   "bbox_left":31,
   "bbox_right":80,
@@ -83,7 +83,7 @@
     },
     "name":"Sastrodude",
     "playback":1,
-    "playbackSpeed":7.0,
+    "playbackSpeed":4.0,
     "playbackSpeedType":0,
     "resourceType":"GMSequence",
     "resourceVersion":"2.0",
