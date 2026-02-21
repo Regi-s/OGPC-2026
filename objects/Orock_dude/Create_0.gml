@@ -1,4 +1,4 @@
-hsp = 0
+hsp = 5
 vsp = 0
 grv = 1.11111111
 walksp = 4

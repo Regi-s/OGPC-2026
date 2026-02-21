@@ -33,6 +33,7 @@
     {"name":"obj_icicle","order":9,"path":"objects/obj_icicle/obj_icicle.yy",},
     {"name":"obj_menu","order":1,"path":"objects/obj_menu/obj_menu.yy",},
     {"name":"obj_settings_button","order":10,"path":"objects/obj_settings_button/obj_settings_button.yy",},
+    {"name":"Oleaf_dude","order":13,"path":"objects/Oleaf_dude/Oleaf_dude.yy",},
     {"name":"ORock_dude","order":12,"path":"objects/ORock_dude/ORock_dude.yy",},
     {"name":"rm_bunny_ball","order":1,"path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},
     {"name":"rm_credits","order":6,"path":"rooms/rm_credits/rm_credits.yy",},

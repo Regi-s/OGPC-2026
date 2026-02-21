@@ -56,6 +56,7 @@
     {"id":{"name":"obj_icicle","path":"objects/obj_icicle/obj_icicle.yy",},},
     {"id":{"name":"obj_menu","path":"objects/obj_menu/obj_menu.yy",},},
     {"id":{"name":"obj_settings_button","path":"objects/obj_settings_button/obj_settings_button.yy",},},
+    {"id":{"name":"Oleaf_dude","path":"objects/Oleaf_dude/Oleaf_dude.yy",},},
     {"id":{"name":"ORock_dude","path":"objects/ORock_dude/ORock_dude.yy",},},
     {"id":{"name":"rm_bunny_ball","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},},
     {"id":{"name":"rm_credits","path":"rooms/rm_credits/rm_credits.yy",},},
