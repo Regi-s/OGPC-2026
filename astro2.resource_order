@@ -24,6 +24,7 @@
     {"name":"settings_text","order":1,"path":"fonts/settings_text/settings_text.yy",},
     {"name":"volume_text","order":2,"path":"fonts/volume_text/volume_text.yy",},
     {"name":"big_button","order":5,"path":"objects/big_button/big_button.yy",},
+    {"name":"invisble_block","order":14,"path":"objects/invisble_block/invisble_block.yy",},
     {"name":"obj_boss_wall","order":8,"path":"objects/obj_boss_wall/obj_boss_wall.yy",},
     {"name":"obj_boss","order":2,"path":"objects/obj_boss/obj_boss.yy",},
     {"name":"obj_bunny_wall","order":7,"path":"objects/obj_bunny_wall/obj_bunny_wall.yy",},

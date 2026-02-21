@@ -46,6 +46,7 @@
     {"id":{"name":"settings_text","path":"fonts/settings_text/settings_text.yy",},},
     {"id":{"name":"volume_text","path":"fonts/volume_text/volume_text.yy",},},
     {"id":{"name":"big_button","path":"objects/big_button/big_button.yy",},},
+    {"id":{"name":"invisble_block","path":"objects/invisble_block/invisble_block.yy",},},
     {"id":{"name":"obj_astrodude","path":"objects/obj_astrodude/obj_astrodude.yy",},},
     {"id":{"name":"obj_boss_wall","path":"objects/obj_boss_wall/obj_boss_wall.yy",},},
     {"id":{"name":"obj_boss","path":"objects/obj_boss/obj_boss.yy",},},
