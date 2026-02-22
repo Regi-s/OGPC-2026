@@ -5,3 +5,4 @@ walksp = 4;
 hsp = walksp;
 countdownrate = 105;
 countdown = countdownrate;
+hp = 9;
