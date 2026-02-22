@@ -1,11 +1,11 @@
 {
   "$GMSprite":"v2",
   "%Name":"Sfire_dude",
-  "bboxMode":0,
-  "bbox_bottom":335,
-  "bbox_left":24,
-  "bbox_right":311,
-  "bbox_top":12,
+  "bboxMode":2,
+  "bbox_bottom":80,
+  "bbox_left":9,
+  "bbox_right":75,
+  "bbox_top":22,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
@@ -17,7 +17,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":384,
+  "height":100,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"f6732978-1af4-492d-9cf6-8798a7034bda","blendMode":0,"displayName":"default","isLocked":false,"name":"f6732978-1af4-492d-9cf6-8798a7034bda","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -90,5 +90,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":384,
+  "width":100,
 }
