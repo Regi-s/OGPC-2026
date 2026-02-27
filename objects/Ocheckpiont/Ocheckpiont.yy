@@ -10,7 +10,7 @@
     "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
-  "persistent":false,
+  "persistent":true,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
   "physicsFriction":0.2,
@@ -32,5 +32,5 @@
     "path":"sprites/check_point/check_point.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }
