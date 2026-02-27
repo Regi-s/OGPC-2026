@@ -5,7 +5,8 @@ if(pd > 180 and pd < 360 and vsp > 0){
 	with(other){
 		hp -= 1;
 		if(hp == 6){
-			ground_pound()
+			ground_pound();
+			hp = 7;
 			//instance_destroy()
 		}
 	}

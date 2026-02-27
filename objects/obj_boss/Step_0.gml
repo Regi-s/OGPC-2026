@@ -47,8 +47,10 @@ if (place_meeting(x,y+vsp,obj_boss_wall))
 
 if (is_ground_pound) {
 	if (place_meeting(x, y + 1, obj_ground_temp)) {
-		grv = grv_normal;
-		vsp = 0;
+		//grv = grv_normal;
+		//vsp = 0;
 		is_ground_pound = false;
+		instance_position(obj_astrodude.x + 1000, obj_astrodude.y +1000, self )
+				
 	}
 }

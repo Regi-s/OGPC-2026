@@ -9,9 +9,9 @@ if (instance_exists(obj_astrodude)) && (canShoot == true)
 		if (countdown <= 0)
 		{
 			countdown = countdownrate + random_range(-10, 10);
-			
 			if(is_ground_pound){
 				ground_pound();
+				un_ground_pound();
 			}
 			else{
 				with (instance_create_layer(x,y, "Instances", obj_icicle))
