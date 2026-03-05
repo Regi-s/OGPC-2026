@@ -1,6 +1,6 @@
 vsp = 0;
 owner = obj_boss
-grv_pound = 1.5;
+grv_pound = 6;
 grv_normal = 0.1;
 grv = grv_normal;
 is_ground_pound = false;
@@ -12,8 +12,14 @@ max_hp = 9;
 hp = max_hp;
 
 function ground_pound() {
-	//vsp = 0;
+	vsp = 0;
 	grv = grv_pound;
 	is_ground_pound = true;
 	vsp = vsp + grv_normal;
+}
+function un_ground_pound() {
+	vsp = 0;
+	grv = grv_normal;
+	is_ground_pound = false;
+	//vsp = vsp + grv_normal;
 }

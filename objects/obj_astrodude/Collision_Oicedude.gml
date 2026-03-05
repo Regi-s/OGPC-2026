@@ -6,5 +6,5 @@ if(pd > 180 and pd < 360 and vsp > 0){
 		instance_destroy()
 	}
 } else {
-	instance_change(Oplayer_deAD, true);
+	instance_position(x, y, Ocheckpiont)
 }
