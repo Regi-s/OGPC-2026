@@ -1,7 +1,7 @@
 {
   "$GMSprite":"v2",
   "%Name":"Sicedude",
-  "bboxMode":2,
+  "bboxMode":0,
   "bbox_bottom":86,
   "bbox_left":9,
   "bbox_right":75,
