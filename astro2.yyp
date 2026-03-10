@@ -58,6 +58,8 @@
     {"id":{"name":"obj_icicle","path":"objects/obj_icicle/obj_icicle.yy",},},
     {"id":{"name":"obj_menu","path":"objects/obj_menu/obj_menu.yy",},},
     {"id":{"name":"obj_pause_menu","path":"objects/obj_pause_menu/obj_pause_menu.yy",},},
+    {"id":{"name":"obj_resume_button","path":"objects/obj_resume_button/obj_resume_button.yy",},},
+    {"id":{"name":"obj_resume_txt","path":"objects/obj_resume_txt/obj_resume_txt.yy",},},
     {"id":{"name":"obj_settings_button","path":"objects/obj_settings_button/obj_settings_button.yy",},},
     {"id":{"name":"Object21","path":"objects/Object21/Object21.yy",},},
     {"id":{"name":"Obunny","path":"objects/Obunny/Obunny.yy",},},

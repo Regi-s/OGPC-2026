@@ -1,1 +1,4 @@
-paused = 0;
+with (all)
+{
+	paused = 0
+}
