@@ -6,7 +6,26 @@ var p_ok = instance_exists(p);
 if (gp_repeat_enabled) {
 	if (gp_cycle_delay_timer > 0) gp_cycle_delay_timer--;
 }
-	
+
+if (place_meeting(x+hsp,y,obj_boss_wall))
+{
+	while (!place_meeting(x+sign(hsp),y,obj_boss_wall))
+	{
+		x = x + sign(hsp);
+	}
+	hsp = -hsp;
+}
+
+
+if (place_meeting(x,y+vsp,obj_boss_wall))
+{
+	while (!place_meeting(x,y+sign(vsp),obj_boss_wall))
+	{
+		y = y + sign(vsp);
+	}
+	vsp = -min(abs(vsp), 10);
+}
+
 // Ground Pound State Machine
 switch (gp_state) {
 	
@@ -20,11 +39,36 @@ switch (gp_state) {
 			tx = clamp(tx, m, room_width - m);
 			ty = clamp(ty, m, room_height - m);
 			
-			x += clamp(tx - x, -gp_track_x_speed, gp_track_x_speed);
-			y += clamp(ty - y, -gp_track_y_speed, gp_track_y_speed);
+			var dx = clamp(tx - x, -gp_track_x_speed, gp_track_x_speed);
+			var dy = clamp(ty - y, -gp_track_y_speed, gp_track_y_speed);
+			
+			// stop at the wall
+			//if (place_meeting(x+hsp,y,obj_boss_wall)) {
+			if (place_meeting(x+dx,y,obj_boss_wall)) {
+				gp_cancel();
+				exit;
+			
+				/*while (!place_meeting(x + sign(dx), y, obj_boss_wall)) {
+					x += sign(dx);
+				}*/
+			} 
+			/*else {
+				x += dx;
+			}*/
+			
+			x += dx;
+			y += dy;
+			
+			/*if (place_meeting(x, y + dy, obj_boss_wall)) {
+				while (!place_meeting(x, y + sign(dy), obj_boss_wall)) {
+					y = sign(dy);
+				}
+			} else {
+				y += dy;
+			}*/
 			
 			x = clamp(x, m, room_width - m);
-			y = clamp(y, m, room_height - m);
+			y = clamp(y, m, room_height - m);			
 		}
 		
 		gp_track_timer--;
@@ -52,8 +96,9 @@ switch (gp_state) {
 			
 			// little hop
 			vsp = -8;
-		} else {
-			y += gp_vsp;
+		}		
+		else {
+			y += gp_vsp;			
 		}
 		exit;
 		
@@ -97,35 +142,6 @@ if (place_meeting(x,y+vsp,obj_ground_temp))
 	vsp = -10;
 }
 y = y + vsp;
-
-
-
-if (place_meeting(x+hsp,y,obj_boss_wall))
-{
-	while (!place_meeting(x+sign(hsp),y,obj_boss_wall))
-	{
-		x = x + sign(hsp);
-	}
-	hsp = -hsp;
-}
-
-if (is_ground_pound)
-{
-	if (place_meeting(x, y + 1, obj_ground_temp))
-	{
-		is_ground_pound = false;
-	}
-		instance_position(obj_astrodude.x + 1000, obj_astrodude.y +1000, self );
-}
-
-if (place_meeting(x,y+vsp,obj_boss_wall))
-{
-	while (!place_meeting(x,y+sign(vsp),obj_boss_wall))
-	{
-		y = y + sign(vsp);
-	}
-	vsp = -min(abs(vsp), 10);
-}
 
 // Safety net
 var m_room = 32;

@@ -28,6 +28,12 @@ countdownrate = 105;
 countdown = countdownrate;
 is_ground_pound = false;
 
+owner = obj_boss
+grv_pound = 6;
+grv_normal = 0.1;
+grv = grv_normal;
+walksp = 4;
+
 function gp_start_track() {
 	gp_state = GPState.TRACK;
 	gp_track_timer = gp_track_time;
@@ -69,8 +75,10 @@ function gp_enable_if_low_hp() {
 	}
 }
 
-owner = obj_boss
-grv_pound = 6;
-grv_normal = 0.1;
-grv = grv_normal;
-walksp = 4;
+function gp_cancel(){
+	gp_state = GPState.NONE;
+	gp_track_timer = 0;
+	gp_vsp = 0;
+	gp_recover_time = 0;
+	gp_cycle_delay_timer = gp_min_cycle_delay;
+}
