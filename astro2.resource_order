@@ -36,6 +36,7 @@
     {"name":"obj_menu","order":1,"path":"objects/obj_menu/obj_menu.yy",},
     {"name":"obj_settings_button","order":10,"path":"objects/obj_settings_button/obj_settings_button.yy",},
     {"name":"Object21","order":20,"path":"objects/Object21/Object21.yy",},
+    {"name":"Object29","order":27,"path":"objects/Object29/Object29.yy",},
     {"name":"Obunny","order":17,"path":"objects/Obunny/Obunny.yy",},
     {"name":"Ocamera","order":25,"path":"objects/Ocamera/Ocamera.yy",},
     {"name":"Ocheckpiont","order":23,"path":"objects/Ocheckpiont/Ocheckpiont.yy",},
@@ -80,6 +81,7 @@
     {"name":"spr_rock_dude","order":8,"path":"sprites/spr_rock_dude/spr_rock_dude.yy",},
     {"name":"spr_temp_icicle","order":14,"path":"sprites/spr_temp_icicle/spr_temp_icicle.yy",},
     {"name":"spr_white","order":23,"path":"sprites/spr_white/spr_white.yy",},
+    {"name":"Sprite29","order":28,"path":"sprites/Sprite29/Sprite29.yy",},
     {"name":"Stile","order":2,"path":"sprites/Stile/Stile.yy",},
   ],
 }
