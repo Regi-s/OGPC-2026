@@ -62,6 +62,8 @@
     {"name":"Sastrodude","order":1,"path":"sprites/Sastrodude/Sastrodude.yy",},
     {"name":"Sbunny","order":20,"path":"sprites/Sbunny/Sbunny.yy",},
     {"name":"Sfire_dude","order":19,"path":"sprites/Sfire_dude/Sfire_dude.yy",},
+    {"name":"Sheart","order":27,"path":"sprites/Sheart/Sheart.yy",},
+    {"name":"SHearts","order":26,"path":"sprites/SHearts/SHearts.yy",},
     {"name":"Sicedude","order":21,"path":"sprites/Sicedude/Sicedude.yy",},
     {"name":"Splayerstill","order":17,"path":"sprites/Splayerstill/Splayerstill.yy",},
     {"name":"Splayerwalk","order":16,"path":"sprites/Splayerwalk/Splayerwalk.yy",},
@@ -78,6 +80,7 @@
     {"name":"spr_rock_dude","order":8,"path":"sprites/spr_rock_dude/spr_rock_dude.yy",},
     {"name":"spr_temp_icicle","order":14,"path":"sprites/spr_temp_icicle/spr_temp_icicle.yy",},
     {"name":"spr_white","order":23,"path":"sprites/spr_white/spr_white.yy",},
+    {"name":"Sprite29","order":28,"path":"sprites/Sprite29/Sprite29.yy",},
     {"name":"Stile","order":2,"path":"sprites/Stile/Stile.yy",},
   ],
 }

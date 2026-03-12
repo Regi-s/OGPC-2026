@@ -6,6 +6,8 @@ if(pd > 180 and pd < 360 and vsp > 0){
 		instance_destroy()
 	}
 } else {
-	x = Ocheckpiont
-	y = Ocheckpiont
+	x = Ocheckpiont.x
+	y = Ocheckpiont.y
+	global.lives = global.lives - 1
+	
 }
