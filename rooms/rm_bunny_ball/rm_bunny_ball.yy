@@ -12,7 +12,6 @@
     {"name":"inst_1C5BCC7B","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},
     {"name":"inst_7806C645","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},
     {"name":"inst_6A9053CC","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},
-    {"name":"inst_4133A022","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},
     {"name":"inst_628EEF39","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},
     {"name":"inst_29797554","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},
     {"name":"inst_2865E8AF","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},
