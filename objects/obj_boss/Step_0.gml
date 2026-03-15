@@ -5,7 +5,7 @@ var p_ok = instance_exists(p);
 // Boss death check
 if (hp <= 0){
 	with (obj_icicle) instance_destroy();
-	instance_destroy();
+	room_goto(rm_gameover);
 	exit;
 }
 

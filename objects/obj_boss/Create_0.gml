@@ -1,6 +1,6 @@
 vsp = choose(-1, 1) * 3;
 hsp = choose(-1, 1) * 4;
-max_hp = 9;
+max_hp = 6;
 hp = max_hp;
 enum GPState { NONE, TRACK, DROP, RECOVER, }
 gp_state = GPState.NONE;
@@ -69,7 +69,7 @@ function gp_fire_ground_icicles() {
 }
 
 function gp_enable_if_low_hp() {
-	if (hp <= 6) {
+	if (hp <= 3) {
 		gp_repeat_enabled = true;
 		
 		if (!ground_pound_triggered) {
