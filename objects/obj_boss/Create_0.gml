@@ -79,6 +79,6 @@ function gp_cancel(){
 	gp_state = GPState.NONE;
 	gp_track_timer = 0;
 	gp_vsp = 0;
-	gp_recover_time = 0;
+	gp_recover_timer = 0;
 	gp_cycle_delay_timer = gp_min_cycle_delay;
 }
