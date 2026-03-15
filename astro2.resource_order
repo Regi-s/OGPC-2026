@@ -13,7 +13,6 @@
     {"name":"Sounds","order":10,"path":"folders/Sounds.yy",},
     {"name":"Sprites","order":11,"path":"folders/Sprites.yy",},
     {"name":"Tile Sets","order":12,"path":"folders/Tile Sets.yy",},
-    {"name":"Timelines","order":13,"path":"folders/Timelines.yy",},
   ],
   "ResourceOrderSettings":[
     {"name":"controls_text","order":3,"path":"fonts/controls_text/controls_text.yy",},
@@ -35,8 +34,6 @@
     {"name":"obj_icicle","order":8,"path":"objects/obj_icicle/obj_icicle.yy",},
     {"name":"obj_menu","order":1,"path":"objects/obj_menu/obj_menu.yy",},
     {"name":"obj_pause_menu","order":21,"path":"objects/obj_pause_menu/obj_pause_menu.yy",},
-    {"name":"obj_resume_button","order":23,"path":"objects/obj_resume_button/obj_resume_button.yy",},
-    {"name":"obj_resume_txt","order":24,"path":"objects/obj_resume_txt/obj_resume_txt.yy",},
     {"name":"obj_settings_button","order":9,"path":"objects/obj_settings_button/obj_settings_button.yy",},
     {"name":"Object21","order":19,"path":"objects/Object21/Object21.yy",},
     {"name":"Obunny","order":16,"path":"objects/Obunny/Obunny.yy",},
