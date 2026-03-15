@@ -96,6 +96,18 @@ switch (gp_state) {
 			
 			// little hop
 			vsp = -8;
+		}
+		// Safety net: treat room bottom as ground if no collision object found
+		else if (y + gp_vsp >= room_height - 32) {
+			y = room_height - 32;
+
+			gp_fire_ground_icicles();
+
+			gp_state = GPState.RECOVER;
+			gp_recover_timer = gp_recover_time;
+			gp_cycle_delay_timer = gp_min_cycle_delay;
+
+			vsp = -8;
 		}		
 		else {
 			y += gp_vsp;			
