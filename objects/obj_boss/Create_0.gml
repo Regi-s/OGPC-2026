@@ -28,6 +28,10 @@ countdownrate = 105;
 countdown = countdownrate;
 is_ground_pound = false;
 
+hit_invincible = false;
+hit_invincible_timer = 0;
+hit_invincible_time = 30;
+
 owner = obj_boss
 grv_pound = 6;
 grv_normal = 0.1;

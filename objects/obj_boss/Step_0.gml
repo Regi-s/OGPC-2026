@@ -2,6 +2,21 @@
 var p = instance_nearest(x, y, obj_astrodude);
 var p_ok = instance_exists(p);
 
+// Boss death check
+if (hp <= 0){
+	with (obj_icicle) instance_destroy();
+	instance_destroy();
+	exit;
+}
+
+// Hit invincible timer 
+if (hit_invincible){
+	hit_invincible_timer--;
+	if(hit_invincible_timer <= 0){
+		hit_invincible = false;	
+	}
+}
+
 // repeat delay timer
 if (gp_repeat_enabled) {
 	if (gp_cycle_delay_timer > 0) gp_cycle_delay_timer--;

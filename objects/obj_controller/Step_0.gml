@@ -10,3 +10,10 @@ if (keyboard_check(vk_control) && keyboard_check_pressed(ord("I"))) {
 if (keyboard_check(vk_control) && keyboard_check_pressed(ord("R"))) {
 	room_goto(rm_main_menu);
 }
+// ctrl + B -> skip to boss in bunny ball room
+if (keyboard_check(vk_control) && keyboard_check_pressed(ord("B"))) {
+	if (room == rm_bunny_ball) && instance_exists(obj_boss) && instance_exists(obj_astrodude) {
+		obj_astrodude.x = obj_boss.x;		
+		obj_astrodude.y = obj_boss.y - 100;		
+	}
+}
