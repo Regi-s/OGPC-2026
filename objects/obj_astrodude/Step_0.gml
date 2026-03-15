@@ -9,7 +9,6 @@ if (key_right or key_left) {
 if !(key_right or key_left) {
 	sprite_index = Splayerstill
 }
-
 var move = key_right - key_left;
 
 hsp = move * walksp;
@@ -20,7 +19,6 @@ if(move)
 }
 
 vsp = vsp + grv;
-
 canjump -= 1;
 if (canjump > 0) && (key_jump)
 {
@@ -58,5 +56,4 @@ if (place_meeting(x,y+vsp,obj_ground_temp))
 	vsp = 0;
 }
 y = y + vsp;
-
 if (hsp != 0) image_xscale = sign(hsp);
