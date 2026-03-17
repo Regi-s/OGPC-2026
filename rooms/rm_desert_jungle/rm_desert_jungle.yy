@@ -90,7 +90,12 @@
     {"name":"inst_401CCA9","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
     {"name":"inst_7E263CD","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
     {"name":"inst_33654724","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
-    {"name":"inst_3C1274D6","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},    
+    {"name":"inst_3C1274D6","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
+    {"name":"inst_71920AFC","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
+    {"name":"inst_401CCA9","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
+    {"name":"inst_6B3F9468","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
+    {"name":"inst_6B3F9468","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
+    {"name":"inst_78DEAD71","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -98,6 +103,7 @@
         {"$GMRInstance":"v4","%Name":"inst_351735F1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_351735F1","objectId":{"name":"obj_astrodude","path":"objects/obj_astrodude/obj_astrodude.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":128.0,"y":224.0,},
         {"$GMRInstance":"v4","%Name":"inst_3FD40957","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3FD40957","objectId":{"name":"obj_pause_menu","path":"objects/obj_pause_menu/obj_pause_menu.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.6,"scaleY":0.565,"x":1056.0,"y":0.0,},
         {"$GMRInstance":"v4","%Name":"inst_77EEFE6A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_77EEFE6A","objectId":{"name":"obj_resumebutton","path":"objects/obj_resumebutton/obj_resumebutton.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.6666667,"scaleY":2.0,"x":768.0,"y":192.0,},
+        {"$GMRInstance":"v4","%Name":"inst_71920AFC","colour":4278190080,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_71920AFC","objectId":{"name":"obj_resume_txt","path":"objects/obj_resume_txt/obj_resume_txt.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1664.0,"y":544.0,},
       ],"layers":[],"name":"player","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_4803AAFE","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4803AAFE","objectId":{"name":"obj_ground_temp","path":"objects/obj_ground_temp/obj_ground_temp.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":32.68,"scaleY":1.0,"x":0.0,"y":672.0,},
