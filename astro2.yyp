@@ -33,7 +33,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.3.217",
+    "IDEVersion":"2024.14.2.213",
   },
   "name":"astro2",
   "resources":[
@@ -58,7 +58,6 @@
     {"id":{"name":"obj_icicle","path":"objects/obj_icicle/obj_icicle.yy",},},
     {"id":{"name":"obj_menu","path":"objects/obj_menu/obj_menu.yy",},},
     {"id":{"name":"obj_pause_menu","path":"objects/obj_pause_menu/obj_pause_menu.yy",},},
-    {"id":{"name":"obj_resume_txt","path":"objects/obj_resume_txt/obj_resume_txt.yy",},},
     {"id":{"name":"obj_resumebutton","path":"objects/obj_resumebutton/obj_resumebutton.yy",},},
     {"id":{"name":"obj_settings_button","path":"objects/obj_settings_button/obj_settings_button.yy",},},
     {"id":{"name":"Object21","path":"objects/Object21/Object21.yy",},},
@@ -98,6 +97,7 @@
     {"id":{"name":"Splayerwalk","path":"sprites/Splayerwalk/Splayerwalk.yy",},},
     {"id":{"name":"spr_astrodude","path":"sprites/spr_astrodude/spr_astrodude.yy",},},
     {"id":{"name":"spr_boss_placeholder","path":"sprites/spr_boss_placeholder/spr_boss_placeholder.yy",},},
+    {"id":{"name":"spr_boss","path":"sprites/spr_boss/spr_boss.yy",},},
     {"id":{"name":"spr_bunny_wall","path":"sprites/spr_bunny_wall/spr_bunny_wall.yy",},},
     {"id":{"name":"spr_enemy_block","path":"sprites/spr_enemy_block/spr_enemy_block.yy",},},
     {"id":{"name":"spr_ground_dirt","path":"sprites/spr_ground_dirt/spr_ground_dirt.yy",},},
