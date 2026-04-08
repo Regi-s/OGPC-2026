@@ -6,16 +6,17 @@
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
-    {"name":"inst_6251A988","path":"rooms/rm_pause/rm_pause.yy",},
+    {"name":"inst_715FBDCA","path":"rooms/rm_pause/rm_pause.yy",},
   ],
   "isDnd":false,
   "layers":[
     {"$GMRAssetLayer":"","%Name":"Assets_1","assets":[
-        {"$GMRTextItem":"v3","%Name":"text_E710EB5","alignment":0,"charSpacing":0.0,"colour":4278190080,"fontId":{"name":"play","path":"fonts/play/play.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_E710EB5","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":1.5,"scaleY":1.4,"text":"Paused","wrap":false,"x":64.0,"y":0.0,},
-        {"$GMRTextItem":"v3","%Name":"text_6ABBB571","alignment":0,"charSpacing":0.0,"colour":4278190080,"fontId":{"name":"play","path":"fonts/play/play.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_6ABBB571","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":0.35,"scaleY":0.45,"text":"Resume","wrap":false,"x":128.0,"y":96.0,},
+        {"$GMRTextItem":"v3","%Name":"text_4A3785E4","alignment":0,"charSpacing":0.0,"colour":4278190080,"fontId":{"name":"play","path":"fonts/play/play.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_4A3785E4","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":0.30935252,"scaleY":0.4,"text":"Resume","wrap":false,"x":151.0,"y":103.0,},
+        {"$GMRTextItem":"v3","%Name":"text_3CA5CE96","alignment":0,"charSpacing":0.0,"colour":4278190080,"fontId":{"name":"play","path":"fonts/play/play.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_3CA5CE96","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":1.2,"scaleY":1.35,"text":"Paused","wrap":false,"x":96.0,"y":0.0,},
+        {"$GMRTextItem":"v3","%Name":"text_5FBF1A82","alignment":0,"charSpacing":0.0,"colour":4278190080,"fontId":{"name":"play","path":"fonts/play/play.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_5FBF1A82","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":0.3093525,"scaleY":0.4,"text":"Settings","wrap":false,"x":151.0,"y":150.0,},
       ],"depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Assets_1","properties":[],"resourceType":"GMRAssetLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
-        {"$GMRInstance":"v4","%Name":"inst_6251A988","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6251A988","objectId":{"name":"obj_resumebutton","path":"objects/obj_resumebutton/obj_resumebutton.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.75,"scaleY":0.45,"x":115.0,"y":92.0,},
+        {"$GMRInstance":"v4","%Name":"inst_715FBDCA","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_715FBDCA","objectId":{"name":"obj_resumebutton","path":"objects/obj_resumebutton/obj_resumebutton.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.75,"scaleY":0.5,"x":135.0,"y":96.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":30.0,"animationSpeedType":0,"colour":4294967295,"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"spr_white","path":"sprites/spr_white/spr_white.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
@@ -38,7 +39,7 @@
     "Height":240,
     "inheritRoomSettings":false,
     "persistent":false,
-    "Width":320,
+    "Width":360,
   },
   "sequenceId":null,
   "views":[

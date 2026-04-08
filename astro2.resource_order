@@ -52,6 +52,7 @@
     {"name":"rm_final_credits","order":8,"path":"rooms/rm_final_credits/rm_final_credits.yy",},
     {"name":"rm_gameover","order":7,"path":"rooms/rm_gameover/rm_gameover.yy",},
     {"name":"rm_main_menu","order":3,"path":"rooms/rm_main_menu/rm_main_menu.yy",},
+    {"name":"rm_pause","order":9,"path":"rooms/rm_pause/rm_pause.yy",},
     {"name":"rm_settings","order":5,"path":"rooms/rm_settings/rm_settings.yy",},
     {"name":"snd_Astro_Dude_Jumping","order":7,"path":"sounds/snd_Astro_Dude_Jumping/snd_Astro_Dude_Jumping.yy",},
     {"name":"snd_burning_sands","order":1,"path":"sounds/snd_burning_sands/snd_burning_sands.yy",},

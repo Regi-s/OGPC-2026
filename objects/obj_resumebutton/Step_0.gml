@@ -1,11 +1,8 @@
-var cam = view_camera[0];
-x = camera_get_view_x(cam) + (camera_get_view_width(cam) / 2) - 130;
-y = 224
-if paused = 0
+if (room = rm_desert_jungle) or (room = rm_ice_cave) or (room = rm_bunny_ball)
 {
-	visible = false
+	visible = false;
 }
-else
+if (room = rm_pause)
 {
-	visible = true
+	visible = true;
 }
