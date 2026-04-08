@@ -32,6 +32,7 @@
     {"name":"obj_credits_button","order":10,"path":"objects/obj_credits_button/obj_credits_button.yy",},
     {"name":"obj_ground_temp","order":3,"path":"objects/obj_ground_temp/obj_ground_temp.yy",},
     {"name":"obj_icicle","order":8,"path":"objects/obj_icicle/obj_icicle.yy",},
+    {"name":"obj_intro_sound","order":24,"path":"objects/obj_intro_sound/obj_intro_sound.yy",},
     {"name":"obj_menu","order":1,"path":"objects/obj_menu/obj_menu.yy",},
     {"name":"obj_pause_menu","order":21,"path":"objects/obj_pause_menu/obj_pause_menu.yy",},
     {"name":"obj_resume_txt","order":23,"path":"objects/obj_resume_txt/obj_resume_txt.yy",},
