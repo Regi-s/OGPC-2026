@@ -59,6 +59,7 @@
     {"name":"inst_6ACB1C29","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},
     {"name":"inst_669B3E0E","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},
     {"name":"inst_155FD798","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},
+    {"name":"inst_7228DFBA","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -166,6 +167,7 @@
         {"$GMRInstance":"v4","%Name":"inst_6ACB1C29","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6ACB1C29","objectId":{"name":"Ohearts","path":"objects/Ohearts/Ohearts.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1088.0,"y":32.0,},
         {"$GMRInstance":"v4","%Name":"inst_669B3E0E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_669B3E0E","objectId":{"name":"obj_boss_wall","path":"objects/obj_boss_wall/obj_boss_wall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":26.0,"scaleY":1.0,"x":8320.0,"y":0.0,},
         {"$GMRInstance":"v4","%Name":"inst_155FD798","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_155FD798","objectId":{"name":"obj_boss_wall","path":"objects/obj_boss_wall/obj_boss_wall.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":10.0,"x":8256.0,"y":64.0,},
+        {"$GMRInstance":"v4","%Name":"inst_7228DFBA","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7228DFBA","objectId":{"name":"obj_bunny_room_sound","path":"objects/obj_bunny_room_sound/obj_bunny_room_sound.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":8115.0,"y":624.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":4.0,"animationSpeedType":0,"colour":4294967295,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":true,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"spr_bunny_wall","path":"sprites/spr_bunny_wall/spr_bunny_wall.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
