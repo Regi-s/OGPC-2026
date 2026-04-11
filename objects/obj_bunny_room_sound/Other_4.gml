@@ -1,0 +1,1 @@
+audio_play_sound(snd_The_Bunny_s_Throne_Room,0,true);

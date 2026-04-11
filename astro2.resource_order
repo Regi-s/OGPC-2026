@@ -27,6 +27,7 @@
     {"name":"obj_backbutton","order":20,"path":"objects/obj_backbutton/obj_backbutton.yy",},
     {"name":"obj_boss_wall","order":7,"path":"objects/obj_boss_wall/obj_boss_wall.yy",},
     {"name":"obj_boss","order":2,"path":"objects/obj_boss/obj_boss.yy",},
+    {"name":"obj_bunny_room_sound","order":25,"path":"objects/obj_bunny_room_sound/obj_bunny_room_sound.yy",},
     {"name":"obj_bunny_wall","order":6,"path":"objects/obj_bunny_wall/obj_bunny_wall.yy",},
     {"name":"obj_controller","order":5,"path":"objects/obj_controller/obj_controller.yy",},
     {"name":"obj_credits_button","order":10,"path":"objects/obj_credits_button/obj_credits_button.yy",},
