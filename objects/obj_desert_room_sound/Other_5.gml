@@ -1,1 +1,1 @@
-audio_stop_sound(snd_The_Bunny_s_Throne_Room);
+audio_stop_sound(snd_Tropical_Jungle);
