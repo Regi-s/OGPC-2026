@@ -55,6 +55,7 @@
     {"id":{"name":"obj_bunny_wall","path":"objects/obj_bunny_wall/obj_bunny_wall.yy",},},
     {"id":{"name":"obj_controller","path":"objects/obj_controller/obj_controller.yy",},},
     {"id":{"name":"obj_credits_button","path":"objects/obj_credits_button/obj_credits_button.yy",},},
+    {"id":{"name":"obj_desert_room_sound","path":"objects/obj_desert_room_sound/obj_desert_room_sound.yy",},},
     {"id":{"name":"obj_ground_temp","path":"objects/obj_ground_temp/obj_ground_temp.yy",},},
     {"id":{"name":"obj_icicle","path":"objects/obj_icicle/obj_icicle.yy",},},
     {"id":{"name":"obj_intro_sound","path":"objects/obj_intro_sound/obj_intro_sound.yy",},},
