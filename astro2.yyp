@@ -64,6 +64,7 @@
     {"id":{"name":"obj_resume_txt","path":"objects/obj_resume_txt/obj_resume_txt.yy",},},
     {"id":{"name":"obj_resumebutton","path":"objects/obj_resumebutton/obj_resumebutton.yy",},},
     {"id":{"name":"obj_settings_button","path":"objects/obj_settings_button/obj_settings_button.yy",},},
+    {"id":{"name":"obj_volume","path":"objects/obj_volume/obj_volume.yy",},},
     {"id":{"name":"Object21","path":"objects/Object21/Object21.yy",},},
     {"id":{"name":"Object29","path":"objects/Object29/Object29.yy",},},
     {"id":{"name":"Obunny","path":"objects/Obunny/Obunny.yy",},},
