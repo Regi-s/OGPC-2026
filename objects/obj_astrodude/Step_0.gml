@@ -45,7 +45,6 @@ if (place_meeting(x+hsp,y,obj_ground_temp) and hsp != 0)
 }
 x = x + hsp;
 
-
 if (place_meeting(x,y+vsp,obj_ground_temp))
 {
 	while (!place_meeting(x,y+sign(vsp),obj_ground_temp) and vsp != 0)
@@ -57,3 +56,15 @@ if (place_meeting(x,y+vsp,obj_ground_temp))
 }
 y = y + vsp;
 if (hsp != 0) image_xscale = sign(hsp);
+
+if (place_meeting(x,y+1,Oground) and hsp != 0) and (!audio_is_playing(snd_walking_in_bunns))
+{
+	audio_play_sound(snd_walking_in_bunns,15,false)
+	//audio_play_sound_ext({sound: snd_walking_in_bunns, loop: false, length: 1});
+}
+
+//if (place_meeting(x,y+1,obj_ground_temp) and hsp != 0) and (!audio_is_playing(snd_Walking_in_desert))
+//{
+	//audio_play_sound(snd_Walking_in_desert,15,false)
+	//audio_play_sound_ext({sound: snd_walking_in_bunns, loop: false, length: 1});
+//}

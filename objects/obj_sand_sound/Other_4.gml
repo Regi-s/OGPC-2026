@@ -1,0 +1,1 @@
+audio_play_sound(snd_burning_sands,0,true);

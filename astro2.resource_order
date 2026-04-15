@@ -33,6 +33,7 @@
     {"name":"obj_bunny_wall","order":12,"path":"objects/obj_bunny_wall/obj_bunny_wall.yy",},
     {"name":"obj_controller","order":11,"path":"objects/obj_controller/obj_controller.yy",},
     {"name":"obj_credits_button","order":16,"path":"objects/obj_credits_button/obj_credits_button.yy",},
+    {"name":"obj_desert_room_sound","order":33,"path":"objects/obj_desert_room_sound/obj_desert_room_sound.yy",},
     {"name":"obj_ground_temp","order":9,"path":"objects/obj_ground_temp/obj_ground_temp.yy",},
     {"name":"obj_icicle","order":14,"path":"objects/obj_icicle/obj_icicle.yy",},
     {"name":"obj_intro_sound","order":30,"path":"objects/obj_intro_sound/obj_intro_sound.yy",},
