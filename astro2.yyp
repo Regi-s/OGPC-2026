@@ -55,6 +55,7 @@
     {"id":{"name":"obj_bunny_wall","path":"objects/obj_bunny_wall/obj_bunny_wall.yy",},},
     {"id":{"name":"obj_controller","path":"objects/obj_controller/obj_controller.yy",},},
     {"id":{"name":"obj_credits_button","path":"objects/obj_credits_button/obj_credits_button.yy",},},
+    {"id":{"name":"obj_credits_text","path":"objects/obj_credits_text/obj_credits_text.yy",},},
     {"id":{"name":"obj_desert_room_sound","path":"objects/obj_desert_room_sound/obj_desert_room_sound.yy",},},
     {"id":{"name":"obj_ground_temp","path":"objects/obj_ground_temp/obj_ground_temp.yy",},},
     {"id":{"name":"obj_icicle","path":"objects/obj_icicle/obj_icicle.yy",},},
@@ -84,6 +85,7 @@
     {"id":{"name":"rm_bunny_ball","path":"rooms/rm_bunny_ball/rm_bunny_ball.yy",},},
     {"id":{"name":"rm_credits","path":"rooms/rm_credits/rm_credits.yy",},},
     {"id":{"name":"rm_desert_jungle","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},},
+    {"id":{"name":"rm_end_credits","path":"rooms/rm_end_credits/rm_end_credits.yy",},},
     {"id":{"name":"rm_final_credits","path":"rooms/rm_final_credits/rm_final_credits.yy",},},
     {"id":{"name":"rm_gameover","path":"rooms/rm_gameover/rm_gameover.yy",},},
     {"id":{"name":"rm_ice_cave","path":"rooms/rm_ice_cave/rm_ice_cave.yy",},},
@@ -147,6 +149,7 @@
     {"roomId":{"name":"rm_gameover","path":"rooms/rm_gameover/rm_gameover.yy",},},
     {"roomId":{"name":"rm_final_credits","path":"rooms/rm_final_credits/rm_final_credits.yy",},},
     {"roomId":{"name":"rm_pause","path":"rooms/rm_pause/rm_pause.yy",},},
+    {"roomId":{"name":"rm_end_credits","path":"rooms/rm_end_credits/rm_end_credits.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
