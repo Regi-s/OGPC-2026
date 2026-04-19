@@ -1,5 +1,3 @@
-
-
 if (place_meeting(x-1,y-1,invisble_block)){
 	hsp = 5
 } else if (place_meeting(x+1,y-1,invisble_block)){
@@ -19,7 +17,6 @@ if (place_meeting(x+hsp,y-1,invisble_block) and hsp != 0)
 }
 x = x + hsp;
 
-
 if (place_meeting(x,y+vsp,invisble_block))
 {
 	while (!place_meeting(x,y+sign(vsp),invisble_block) and vsp != 0)
@@ -30,6 +27,5 @@ if (place_meeting(x,y+vsp,invisble_block))
 	vsp = 0;
 }
 y = y + vsp;
-
 
 if (hsp != 0) image_xscale = sign(hsp);

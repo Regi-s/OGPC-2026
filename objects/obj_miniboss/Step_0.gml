@@ -3,7 +3,6 @@ var p_ok = instance_exists(p);
 
 if (hp <= 0){
 	with (obj_icicle) instance_destroy();
-	room_goto(rm_gameover);
 	exit;
 }
 

@@ -1,1 +1,1 @@
-alarm[0] = fps(5);
+//alarm[0] = fps(5);

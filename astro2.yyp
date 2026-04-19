@@ -33,7 +33,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.2.213",
+    "IDEVersion":"2024.14.4.222",
   },
   "name":"astro2",
   "resources":[
@@ -132,6 +132,7 @@
     {"id":{"name":"spr_ice_caverns","path":"sprites/spr_ice_caverns/spr_ice_caverns.yy",},},
     {"id":{"name":"spr_leaf_dude","path":"sprites/spr_leaf_dude/spr_leaf_dude.yy",},},
     {"id":{"name":"spr_menu_bg","path":"sprites/spr_menu_bg/spr_menu_bg.yy",},},
+    {"id":{"name":"spr_miniboss_dead","path":"sprites/spr_miniboss_dead/spr_miniboss_dead.yy",},},
     {"id":{"name":"spr_miniboss","path":"sprites/spr_miniboss/spr_miniboss.yy",},},
     {"id":{"name":"spr_rock_dude","path":"sprites/spr_rock_dude/spr_rock_dude.yy",},},
     {"id":{"name":"spr_temp_icicle","path":"sprites/spr_temp_icicle/spr_temp_icicle.yy",},},

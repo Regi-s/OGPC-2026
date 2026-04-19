@@ -105,6 +105,7 @@
     {"name":"spr_ice_caverns","order":7,"path":"sprites/spr_ice_caverns/spr_ice_caverns.yy",},
     {"name":"spr_leaf_dude","order":8,"path":"sprites/spr_leaf_dude/spr_leaf_dude.yy",},
     {"name":"spr_menu_bg","order":19,"path":"sprites/spr_menu_bg/spr_menu_bg.yy",},
+    {"name":"spr_miniboss_dead","order":31,"path":"sprites/spr_miniboss_dead/spr_miniboss_dead.yy",},
     {"name":"spr_miniboss","order":30,"path":"sprites/spr_miniboss/spr_miniboss.yy",},
     {"name":"spr_rock_dude","order":9,"path":"sprites/spr_rock_dude/spr_rock_dude.yy",},
     {"name":"spr_temp_icicle","order":15,"path":"sprites/spr_temp_icicle/spr_temp_icicle.yy",},
