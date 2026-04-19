@@ -32,6 +32,7 @@
     {"name":"obj_bunny_room_sound","order":31,"path":"objects/obj_bunny_room_sound/obj_bunny_room_sound.yy",},
     {"name":"obj_bunny_wall","order":12,"path":"objects/obj_bunny_wall/obj_bunny_wall.yy",},
     {"name":"obj_controller","order":11,"path":"objects/obj_controller/obj_controller.yy",},
+    {"name":"obj_controls_toggler","order":39,"path":"objects/obj_controls_toggler/obj_controls_toggler.yy",},
     {"name":"obj_credits_button","order":16,"path":"objects/obj_credits_button/obj_credits_button.yy",},
     {"name":"obj_credits_text","order":37,"path":"objects/obj_credits_text/obj_credits_text.yy",},
     {"name":"obj_desert_room_sound","order":34,"path":"objects/obj_desert_room_sound/obj_desert_room_sound.yy",},
