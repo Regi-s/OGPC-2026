@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":41.320248,
+  "duration":0.25517008,
   "exportDir":"",
   "name":"snd_Astro_Dude_Jumping",
   "parent":{

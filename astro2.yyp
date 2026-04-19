@@ -33,7 +33,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.3.217",
+    "IDEVersion":"2024.14.2.213",
   },
   "name":"astro2",
   "resources":[
@@ -62,6 +62,7 @@
     {"id":{"name":"obj_intro_sound","path":"objects/obj_intro_sound/obj_intro_sound.yy",},},
     {"id":{"name":"obj_menu_return","path":"objects/obj_menu_return/obj_menu_return.yy",},},
     {"id":{"name":"obj_menu","path":"objects/obj_menu/obj_menu.yy",},},
+    {"id":{"name":"obj_miniboss","path":"objects/obj_miniboss/obj_miniboss.yy",},},
     {"id":{"name":"obj_pause_menu","path":"objects/obj_pause_menu/obj_pause_menu.yy",},},
     {"id":{"name":"obj_quit_button","path":"objects/obj_quit_button/obj_quit_button.yy",},},
     {"id":{"name":"obj_resume_txt","path":"objects/obj_resume_txt/obj_resume_txt.yy",},},
@@ -131,6 +132,7 @@
     {"id":{"name":"spr_ice_caverns","path":"sprites/spr_ice_caverns/spr_ice_caverns.yy",},},
     {"id":{"name":"spr_leaf_dude","path":"sprites/spr_leaf_dude/spr_leaf_dude.yy",},},
     {"id":{"name":"spr_menu_bg","path":"sprites/spr_menu_bg/spr_menu_bg.yy",},},
+    {"id":{"name":"spr_miniboss","path":"sprites/spr_miniboss/spr_miniboss.yy",},},
     {"id":{"name":"spr_rock_dude","path":"sprites/spr_rock_dude/spr_rock_dude.yy",},},
     {"id":{"name":"spr_temp_icicle","path":"sprites/spr_temp_icicle/spr_temp_icicle.yy",},},
     {"id":{"name":"spr_white","path":"sprites/spr_white/spr_white.yy",},},
