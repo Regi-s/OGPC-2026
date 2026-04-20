@@ -1,2 +1,2 @@
 paused = 0;
-checkroom = 1;
+global.checkroom = 1;

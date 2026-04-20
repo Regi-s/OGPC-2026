@@ -2,9 +2,9 @@
   "$GMSprite":"v2",
   "%Name":"spr_game_over_bg",
   "bboxMode":0,
-  "bbox_bottom":3726,
+  "bbox_bottom":767,
   "bbox_left":0,
-  "bbox_right":5363,
+  "bbox_right":1365,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -16,7 +16,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":3727,
+  "height":768,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"ed3ed08d-1a56-46f7-870d-9629651216ba","blendMode":0,"displayName":"default","isLocked":false,"name":"ed3ed08d-1a56-46f7-870d-9629651216ba","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":5364,
+  "width":1366,
 }
