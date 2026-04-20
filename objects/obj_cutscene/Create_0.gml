@@ -1,1 +1,1 @@
-panel = 1;
+global.panel = 1;
