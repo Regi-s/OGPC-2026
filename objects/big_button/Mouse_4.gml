@@ -1,1 +1,1 @@
-room_goto(rm_desert_jungle);
+room_goto(rm_cutscene);
