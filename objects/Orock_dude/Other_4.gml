@@ -1,0 +1,2 @@
+x = enemycheckx;
+y = enemychecky;
