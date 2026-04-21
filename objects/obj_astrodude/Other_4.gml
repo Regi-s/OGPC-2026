@@ -1,2 +1,2 @@
-x = global.checkx;
-y = global.checky;
+x = Ocheckpiont.x;
+y = Ocheckpiont.y;

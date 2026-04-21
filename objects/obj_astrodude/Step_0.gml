@@ -68,16 +68,3 @@ if (place_meeting(x,y+1,Oground) and hsp != 0) and (!audio_is_playing(snd_walkin
 	//audio_play_sound(snd_Walking_in_desert,15,false)
 	//audio_play_sound_ext({sound: snd_walking_in_bunns, loop: false, length: 1});
 //}
-with(all)
-if (room = rm_desert_jungle)
-{
-	global.checkroom = 1
-}
-if (room = rm_ice_cave)
-{
-	global.checkroom = 2
-}
-if (room = rm_bunny_ball)
-{
-	global.checkroom = 3
-}
