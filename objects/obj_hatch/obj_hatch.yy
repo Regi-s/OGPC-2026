@@ -1,9 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"Object21",
+  "%Name":"obj_hatch",
   "eventList":[],
   "managed":true,
-  "name":"Object21",
+  "name":"obj_hatch",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -28,9 +28,9 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"place_holder",
-    "path":"sprites/place_holder/place_holder.yy",
+    "name":"spr_secret_hatch",
+    "path":"sprites/spr_secret_hatch/spr_secret_hatch.yy",
   },
   "spriteMaskId":null,
-  "visible":false,
+  "visible":true,
 }
