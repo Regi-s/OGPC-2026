@@ -68,3 +68,12 @@ if (place_meeting(x,y+1,Oground) and hsp != 0) and (!audio_is_playing(snd_walkin
 	//audio_play_sound(snd_Walking_in_desert,15,false)
 	//audio_play_sound_ext({sound: snd_walking_in_bunns, loop: false, length: 1});
 //}
+if (iframes = true)
+{
+	visible = false
+	visible = true
+}
+if (global.lives = 0)
+{
+	room_goto(rm_gameover)
+}
