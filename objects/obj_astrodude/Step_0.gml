@@ -70,8 +70,11 @@ if (place_meeting(x,y+1,Oground) and hsp != 0) and (!audio_is_playing(snd_walkin
 //}
 if (iframes = true)
 {
-	visible = false
-	visible = true
+	image_alpha = 0.4
+}
+else
+{
+	image_alpha = 1
 }
 if (global.lives = 0)
 {
