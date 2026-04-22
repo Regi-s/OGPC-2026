@@ -114,6 +114,7 @@
     {"name":"spr_ground_sand","order":10,"path":"sprites/spr_ground_sand/spr_ground_sand.yy",},
     {"name":"spr_ground_temp","order":4,"path":"sprites/spr_ground_temp/spr_ground_temp.yy",},
     {"name":"spr_ice_caverns","order":7,"path":"sprites/spr_ice_caverns/spr_ice_caverns.yy",},
+    {"name":"spr_jungle_background","order":39,"path":"sprites/spr_jungle_background/spr_jungle_background.yy",},
     {"name":"spr_leaf_dude","order":8,"path":"sprites/spr_leaf_dude/spr_leaf_dude.yy",},
     {"name":"spr_menu_bg","order":19,"path":"sprites/spr_menu_bg/spr_menu_bg.yy",},
     {"name":"spr_miniboss_dead","order":31,"path":"sprites/spr_miniboss_dead/spr_miniboss_dead.yy",},
@@ -123,7 +124,6 @@
     {"name":"spr_temp_icicle","order":15,"path":"sprites/spr_temp_icicle/spr_temp_icicle.yy",},
     {"name":"spr_white","order":24,"path":"sprites/spr_white/spr_white.yy",},
     {"name":"Sprite29","order":29,"path":"sprites/Sprite29/Sprite29.yy",},
-    {"name":"Sprite40","order":39,"path":"sprites/Sprite40/Sprite40.yy",},
     {"name":"Stile","order":3,"path":"sprites/Stile/Stile.yy",},
   ],
 }
