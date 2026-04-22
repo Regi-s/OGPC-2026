@@ -70,6 +70,7 @@
     {"id":{"name":"obj_miniboss","path":"objects/obj_miniboss/obj_miniboss.yy",},},
     {"id":{"name":"obj_pause_menu","path":"objects/obj_pause_menu/obj_pause_menu.yy",},},
     {"id":{"name":"obj_quit_button","path":"objects/obj_quit_button/obj_quit_button.yy",},},
+    {"id":{"name":"obj_restart_button","path":"objects/obj_restart_button/obj_restart_button.yy",},},
     {"id":{"name":"obj_resume_txt","path":"objects/obj_resume_txt/obj_resume_txt.yy",},},
     {"id":{"name":"obj_resumebutton","path":"objects/obj_resumebutton/obj_resumebutton.yy",},},
     {"id":{"name":"obj_settings_button","path":"objects/obj_settings_button/obj_settings_button.yy",},},

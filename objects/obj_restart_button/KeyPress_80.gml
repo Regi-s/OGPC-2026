@@ -1,0 +1,3 @@
+
+paused = 1;
+room_goto(rm_pause)
