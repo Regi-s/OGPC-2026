@@ -123,6 +123,7 @@
     {"name":"spr_temp_icicle","order":15,"path":"sprites/spr_temp_icicle/spr_temp_icicle.yy",},
     {"name":"spr_white","order":24,"path":"sprites/spr_white/spr_white.yy",},
     {"name":"Sprite29","order":29,"path":"sprites/Sprite29/Sprite29.yy",},
+    {"name":"Sprite40","order":39,"path":"sprites/Sprite40/Sprite40.yy",},
     {"name":"Stile","order":3,"path":"sprites/Stile/Stile.yy",},
   ],
 }

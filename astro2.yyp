@@ -150,6 +150,7 @@
     {"id":{"name":"spr_temp_icicle","path":"sprites/spr_temp_icicle/spr_temp_icicle.yy",},},
     {"id":{"name":"spr_white","path":"sprites/spr_white/spr_white.yy",},},
     {"id":{"name":"Sprite29","path":"sprites/Sprite29/Sprite29.yy",},},
+    {"id":{"name":"Sprite40","path":"sprites/Sprite40/Sprite40.yy",},},
     {"id":{"name":"Stile","path":"sprites/Stile/Stile.yy",},},
   ],
   "resourceType":"GMProject",
