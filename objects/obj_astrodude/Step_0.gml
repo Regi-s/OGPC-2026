@@ -9,7 +9,6 @@ if (key_right or key_left) {
 if !(key_right or key_left) {
 	sprite_index = Splayerstill
 }
-
 var move = key_right - key_left;
 
 hsp = move * walksp;
