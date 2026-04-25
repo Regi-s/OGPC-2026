@@ -1,6 +1,6 @@
 var pd = point_direction(x, y,other.x,other.y)
-if (iframes = true)
-{
+if (iframes = true) or (sprite_index = spr_miniboss_dead)
+{ 
 	exit;
 }
 else if (pd > 180 and pd < 360 and vsp > 0)
@@ -10,8 +10,9 @@ else if (pd > 180 and pd < 360 and vsp > 0)
 	{
 		hp -= 1;
 		if (hp <= 0) {
-			sprite_index = spr_miniboss_dead;
-				instance_destroy()
+			global.dying_enemy = 5;
+			instance_create_layer(x, y, Instances, obj_dying_enemy);
+			instance_destroy();
 		}
 	}
 } 
