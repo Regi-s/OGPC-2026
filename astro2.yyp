@@ -144,6 +144,7 @@
     {"id":{"name":"spr_ice_caverns","path":"sprites/spr_ice_caverns/spr_ice_caverns.yy",},},
     {"id":{"name":"spr_ice_dude_dying","path":"sprites/spr_ice_dude_dying/spr_ice_dude_dying.yy",},},
     {"id":{"name":"spr_leaf_dude_dying","path":"sprites/spr_leaf_dude_dying/spr_leaf_dude_dying.yy",},},
+    {"id":{"name":"spr_jungle_background","path":"sprites/spr_jungle_background/spr_jungle_background.yy",},},
     {"id":{"name":"spr_leaf_dude","path":"sprites/spr_leaf_dude/spr_leaf_dude.yy",},},
     {"id":{"name":"spr_menu_bg","path":"sprites/spr_menu_bg/spr_menu_bg.yy",},},
     {"id":{"name":"spr_miniboss_dead","path":"sprites/spr_miniboss_dead/spr_miniboss_dead.yy",},},

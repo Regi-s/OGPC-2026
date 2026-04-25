@@ -115,6 +115,7 @@
     {"name":"spr_ground_sand","order":10,"path":"sprites/spr_ground_sand/spr_ground_sand.yy",},
     {"name":"spr_ground_temp","order":4,"path":"sprites/spr_ground_temp/spr_ground_temp.yy",},
     {"name":"spr_ice_caverns","order":7,"path":"sprites/spr_ice_caverns/spr_ice_caverns.yy",},
+    {"name":"spr_jungle_background","order":39,"path":"sprites/spr_jungle_background/spr_jungle_background.yy",},
     {"name":"spr_ice_dude_dying","order":42,"path":"sprites/spr_ice_dude_dying/spr_ice_dude_dying.yy",},
     {"name":"spr_leaf_dude_dying","order":43,"path":"sprites/spr_leaf_dude_dying/spr_leaf_dude_dying.yy",},
     {"name":"spr_leaf_dude","order":8,"path":"sprites/spr_leaf_dude/spr_leaf_dude.yy",},
