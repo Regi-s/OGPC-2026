@@ -1,11 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"obj_pause_menu",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "%Name":"obj_jungle_bg",
+  "eventList":[],
   "managed":true,
-  "name":"obj_pause_menu",
+  "name":"obj_jungle_bg",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -30,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_white",
-    "path":"sprites/spr_white/spr_white.yy",
+    "name":"spr_jungle",
+    "path":"sprites/spr_jungle/spr_jungle.yy",
   },
   "spriteMaskId":null,
   "visible":true,
