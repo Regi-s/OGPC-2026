@@ -66,6 +66,7 @@
     {"id":{"name":"obj_hatch","path":"objects/obj_hatch/obj_hatch.yy",},},
     {"id":{"name":"obj_icicle","path":"objects/obj_icicle/obj_icicle.yy",},},
     {"id":{"name":"obj_intro_sound","path":"objects/obj_intro_sound/obj_intro_sound.yy",},},
+    {"id":{"name":"obj_medkit","path":"objects/obj_medkit/obj_medkit.yy",},},
     {"id":{"name":"obj_menu_return","path":"objects/obj_menu_return/obj_menu_return.yy",},},
     {"id":{"name":"obj_menu","path":"objects/obj_menu/obj_menu.yy",},},
     {"id":{"name":"obj_miniboss","path":"objects/obj_miniboss/obj_miniboss.yy",},},

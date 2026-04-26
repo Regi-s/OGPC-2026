@@ -44,6 +44,7 @@
     {"name":"obj_hatch","order":24,"path":"objects/obj_hatch/obj_hatch.yy",},
     {"name":"obj_icicle","order":13,"path":"objects/obj_icicle/obj_icicle.yy",},
     {"name":"obj_intro_sound","order":29,"path":"objects/obj_intro_sound/obj_intro_sound.yy",},
+    {"name":"obj_medkit","order":44,"path":"objects/obj_medkit/obj_medkit.yy",},
     {"name":"obj_menu_return","order":35,"path":"objects/obj_menu_return/obj_menu_return.yy",},
     {"name":"obj_menu","order":6,"path":"objects/obj_menu/obj_menu.yy",},
     {"name":"obj_miniboss","order":37,"path":"objects/obj_miniboss/obj_miniboss.yy",},

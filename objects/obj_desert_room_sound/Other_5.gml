@@ -1,1 +1,2 @@
 audio_stop_sound(snd_Tropical_Jungle);
+audio_stop_sound(snd_burning_sands);
