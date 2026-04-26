@@ -9,9 +9,8 @@ else if (pd > 180 and pd < 360 and vsp > 0)
 	with(other)
 	{
 		hp -= 1;
-		if (hp <= 0) {
-			global.dying_enemy = 5;
-			instance_create_layer(x, y, Instances, obj_dying_enemy);
+		if (hp <= 0)
+		{
 			instance_destroy();
 		}
 	}

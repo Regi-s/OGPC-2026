@@ -8,8 +8,6 @@ else if(pd > 180 and pd < 360 and vsp > 0)
 	vsp -= 20
 	with(other)
 	{
-		global.dying_enemy = 3;
-		instance_create_layer(x, y, Instances, obj_dying_enemy);
 		instance_destroy();
 	}
 } 
