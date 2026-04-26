@@ -1,7 +1,7 @@
 var p = instance_nearest(x, y, obj_astrodude);
 var p_ok = instance_exists(p);
 
-if (hp <= 0){
+if (global.minibosshp <= 0){
 	with (obj_icicle) instance_destroy();
 	exit;
 }

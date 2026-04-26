@@ -1,7 +1,7 @@
 vsp = choose(-1, 1) * 3;
 hsp = choose(-1, 1) * 4;
 max_hp = 3;
-hp = max_hp;
+global.minibosshp = max_hp;
 
 canShoot = true;
 countdownrate = 105;

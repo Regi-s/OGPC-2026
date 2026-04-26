@@ -8,8 +8,8 @@ else if (pd > 180 and pd < 360 and vsp > 0)
 	vsp -= 30
 	with(other)
 	{
-		hp -= 1;
-		if (hp <= 0)
+		global.minibosshp -= 1;
+		if (global.minibosshp <= 0)
 		{
 			instance_destroy();
 		}

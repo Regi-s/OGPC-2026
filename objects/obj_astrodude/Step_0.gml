@@ -30,6 +30,7 @@ if (place_meeting(x,y+1,obj_ground_temp)) and (key_jump)
 {
 	
 	vsp = -24;
+	audio_play_sound(snd_Astro_Dude_Jumping, 10, false);
 }
 
 
