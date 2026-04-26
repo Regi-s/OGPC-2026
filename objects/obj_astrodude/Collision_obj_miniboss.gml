@@ -5,7 +5,7 @@ if (iframes = true) or (sprite_index = spr_miniboss_dead)
 }
 else if (pd > 180 and pd < 360 and vsp > 0)
 {
-	vsp -= 30
+	vsp -= 40
 	with(other)
 	{
 		global.minibosshp -= 1;

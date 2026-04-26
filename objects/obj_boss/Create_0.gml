@@ -59,13 +59,6 @@ function gp_fire_ground_icicles() {
 		image_angle = direction;
 		speed = 5;
 	}
-	
-	// up
-	with (instance_create_layer(x, yy, "Instances", obj_icicle)) {
-		direction = 90;
-		image_angle = direction;
-		speed = 5
-	}
 }
 
 function gp_enable_if_low_hp() {
