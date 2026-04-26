@@ -1,0 +1,3 @@
+
+audio_stop_sound(snd_burning_sands)
+audio_stop_sound(snd_Tropical_Jungle)

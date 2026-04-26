@@ -99,6 +99,7 @@
     {"name":"Sicedude","order":22,"path":"sprites/Sicedude/Sicedude.yy",},
     {"name":"Splayerstill","order":18,"path":"sprites/Splayerstill/Splayerstill.yy",},
     {"name":"Splayerwalk","order":17,"path":"sprites/Splayerwalk/Splayerwalk.yy",},
+    {"name":"spr_blue","order":44,"path":"sprites/spr_blue/spr_blue.yy",},
     {"name":"spr_boss_placeholder","order":5,"path":"sprites/spr_boss_placeholder/spr_boss_placeholder.yy",},
     {"name":"spr_boss","order":1,"path":"sprites/spr_boss/spr_boss.yy",},
     {"name":"spr_bunny_wall","order":13,"path":"sprites/spr_bunny_wall/spr_bunny_wall.yy",},

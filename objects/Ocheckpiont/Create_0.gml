@@ -1,3 +1,3 @@
-x = 96;
-y = 192;
+x = 112;
+y = 224;
 global.checkroom = rm_desert_jungle;

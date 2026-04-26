@@ -126,6 +126,7 @@
     {"id":{"name":"Splayerstill","path":"sprites/Splayerstill/Splayerstill.yy",},},
     {"id":{"name":"Splayerwalk","path":"sprites/Splayerwalk/Splayerwalk.yy",},},
     {"id":{"name":"spr_astrodude","path":"sprites/spr_astrodude/spr_astrodude.yy",},},
+    {"id":{"name":"spr_blue","path":"sprites/spr_blue/spr_blue.yy",},},
     {"id":{"name":"spr_boss_placeholder","path":"sprites/spr_boss_placeholder/spr_boss_placeholder.yy",},},
     {"id":{"name":"spr_boss","path":"sprites/spr_boss/spr_boss.yy",},},
     {"id":{"name":"spr_bunny_wall","path":"sprites/spr_bunny_wall/spr_bunny_wall.yy",},},
