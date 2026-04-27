@@ -2,13 +2,6 @@
 var p = instance_nearest(x, y, obj_astrodude);
 var p_ok = instance_exists(p);
 
-// Boss death check
-if (hp <= 0){
-	with (obj_icicle) instance_destroy();
-	room_goto(rm_gameover);
-	exit;
-}
-
 // Hit invincible timer 
 if (hit_invincible){
 	hit_invincible_timer--;
@@ -180,6 +173,5 @@ if (y < m_room) { y = m_room; vsp = abs(vsp); }
 else if (y > room_height - m_room) { y = room_height - m_room; vsp = -abs(vsp); }
 if (hp = 0)
 {
-	instance_destroy(obj_boss);
-	alarm[2] = game_get_speed(gamespeed_fps) * 3;
+	destroy_boss();
 }

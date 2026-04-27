@@ -6,7 +6,7 @@ if (iframes = true)
 }
 else if (pd > 180 and pd < 360 and vsp > 0)
 {
-	vsp -= 50
+	vsp -= 45;
 	with(other){
 		hp -= 1;
 		if (hp <= 3) {

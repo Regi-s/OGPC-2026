@@ -1,5 +1,5 @@
-vsp = choose(-1, 1) * 3;
-hsp = choose(-1, 1) * 2.5;
+vsp = choose(-1, 1) * 2;
+hsp = choose(-1, 1) * 3;
 max_hp = 6;
 hp = max_hp;
 enum GPState { NONE, TRACK, DROP, RECOVER, }
@@ -10,7 +10,7 @@ gp_repeat_enabled = false
 gp_track_time = 30; // how long to follow player (in frames)
 gp_track_timer = 0;
 
-gp_hover_height = 170; // how high above player to hover
+gp_hover_height = 270; // how high above player to hover
 gp_track_x_speed = 10; // how fast to move sidways during track
 gp_track_y_speed = 8; // how fast to move up/down during track
 
@@ -78,4 +78,9 @@ function gp_cancel(){
 	gp_vsp = 0;
 	gp_recover_timer = 0;
 	gp_cycle_delay_timer = gp_min_cycle_delay;
+}
+function destroy_boss()
+{
+	instance_destroy()
+	room_goto(rm_end_credits);
 }
