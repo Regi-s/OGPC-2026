@@ -178,3 +178,8 @@ else if (x > room_width - m_room) {x = room_width - m_room; hsp = -abs(hsp); }
 
 if (y < m_room) { y = m_room; vsp = abs(vsp); }
 else if (y > room_height - m_room) { y = room_height - m_room; vsp = -abs(vsp); }
+if (hp = 0)
+{
+	instance_destroy(obj_boss);
+	alarm[2] = game_get_speed(gamespeed_fps) * 3;
+}

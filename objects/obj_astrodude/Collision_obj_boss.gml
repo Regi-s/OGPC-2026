@@ -12,11 +12,6 @@ else if (pd > 180 and pd < 360 and vsp > 0)
 		if (hp <= 3) {
 			gp_enable_if_low_hp();
 		}
-		if (hp = 0)
-		{
-			instance_destroy(obj_boss);
-			alarm[2] = game_get_speed(gamespeed_fps) * 3;
-		}
 	}
 }
 else
