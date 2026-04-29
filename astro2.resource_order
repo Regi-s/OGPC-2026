@@ -112,6 +112,7 @@
     {"name":"spr_desert_to_jungle","order":47,"path":"sprites/spr_desert_to_jungle/spr_desert_to_jungle.yy",},
     {"name":"spr_desert","order":45,"path":"sprites/spr_desert/spr_desert.yy",},
     {"name":"spr_enemy_block","order":14,"path":"sprites/spr_enemy_block/spr_enemy_block.yy",},
+    {"name":"spr_fire_ball","order":49,"path":"sprites/spr_fire_ball/spr_fire_ball.yy",},
     {"name":"spr_fire_dude_dying","order":41,"path":"sprites/spr_fire_dude_dying/spr_fire_dude_dying.yy",},
     {"name":"spr_game_over_bg","order":36,"path":"sprites/spr_game_over_bg/spr_game_over_bg.yy",},
     {"name":"spr_ground_dirt","order":12,"path":"sprites/spr_ground_dirt/spr_ground_dirt.yy",},
