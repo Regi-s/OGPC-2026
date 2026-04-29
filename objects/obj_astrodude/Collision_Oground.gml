@@ -1,1 +1,1 @@
-audio_play_sound(snd_walking_in_bunns, 0, true);
+//audio_play_sound(snd_walking_in_bunns, 0, true);

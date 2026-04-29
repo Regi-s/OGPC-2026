@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.01770975,
+  "duration":0.6993651,
   "exportDir":"",
   "name":"snd_Walking_in_desert",
   "parent":{
