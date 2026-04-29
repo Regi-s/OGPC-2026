@@ -58,13 +58,19 @@ if (place_meeting(x,y+vsp,obj_ground_temp))
 y = y + vsp;
 if (hsp != 0) image_xscale = sign(hsp);
 
-/*if (place_meeting(x,y+1,Oground) and hsp != 0) and (!audio_is_playing(snd_walking_in_bunns))
+if (room == rm_ice_cave) and (place_meeting(x,y+1,Oground) and hsp != 0) and (!audio_is_playing(snd_walking_on_ice))
 {
-	audio_play_sound(snd_walking_in_bunns,15,false)
-	//audio_play_sound_ext({sound: snd_walking_in_bunns, loop: false, length: 1});
-}*/
+	walk_sound_id = audio_play_sound(snd_walking_on_ice,15,false);
+	walk_sound_timer = walk_sound_max_time;
+}
 
-if (place_meeting(x,y+1,obj_ground_temp) and hsp != 0) and (!audio_is_playing(snd_Walking_in_desert))
+if (room == rm_bunny_ball) and (place_meeting(x,y+1,Oground) and hsp != 0) and (!audio_is_playing(snd_walking_in_bunns))
+{
+	walk_sound_id = audio_play_sound(snd_walking_in_bunns,15,false);
+	walk_sound_timer = walk_sound_max_time;
+}
+
+if (room == rm_desert_jungle) and (place_meeting(x,y+1,obj_ground_temp) and hsp != 0) and (!audio_is_playing(snd_Walking_in_desert))
 {
 	walk_sound_id = audio_play_sound(snd_Walking_in_desert,15,false);
 	walk_sound_timer = walk_sound_max_time;
