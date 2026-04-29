@@ -80,9 +80,6 @@
     {"name":"inst_54746CF5","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
     {"name":"inst_3845D1A5","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
     {"name":"inst_4CD2F198","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
-    {"name":"inst_6B3F9468","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
-    {"name":"inst_6B3F9468","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
-    {"name":"inst_78DEAD71","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
     {"name":"inst_64229DAB","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
     {"name":"inst_129246D8","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
     {"name":"inst_8481E3F","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
@@ -91,6 +88,10 @@
     {"name":"inst_848FFB8","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
     {"name":"inst_AD42012","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
     {"name":"inst_2809B087","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
+    {"name":"inst_5007A1EF","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
+    {"name":"inst_6B3F9468","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
+    {"name":"inst_6B3F9468","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
+    {"name":"inst_78DEAD71","path":"rooms/rm_desert_jungle/rm_desert_jungle.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -98,6 +99,7 @@
         {"$GMRInstance":"v4","%Name":"inst_83A524B","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_83A524B","objectId":{"name":"obj_desert_room_sound","path":"objects/obj_desert_room_sound/obj_desert_room_sound.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":-1.0,"scaleY":12.866667,"x":5056.0,"y":0.0,},
         {"$GMRInstance":"v4","%Name":"inst_351735F1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_351735F1","objectId":{"name":"obj_astrodude","path":"objects/obj_astrodude/obj_astrodude.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.32,"scaleY":1.0,"x":112.0,"y":224.0,},
         {"$GMRInstance":"v4","%Name":"inst_77EEFE6A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_77EEFE6A","objectId":{"name":"obj_resumebutton","path":"objects/obj_resumebutton/obj_resumebutton.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.6666667,"scaleY":2.0,"x":768.0,"y":192.0,},
+        {"$GMRInstance":"v4","%Name":"inst_5007A1EF","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5007A1EF","objectId":{"name":"obj_medkit","path":"objects/obj_medkit/obj_medkit.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.4,"scaleY":1.4,"x":5152.0,"y":256.0,},
       ],"layers":[],"name":"player","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_64229DAB","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_64229DAB","objectId":{"name":"obj_desert_bg","path":"objects/obj_desert_bg/obj_desert_bg.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.32,"scaleY":0.195,"x":0.0,"y":0.0,},
