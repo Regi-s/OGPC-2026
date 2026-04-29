@@ -63,6 +63,7 @@
     {"id":{"name":"obj_cutscene","path":"objects/obj_cutscene/obj_cutscene.yy",},},
     {"id":{"name":"obj_desert_bg","path":"objects/obj_desert_bg/obj_desert_bg.yy",},},
     {"id":{"name":"obj_desert_room_sound","path":"objects/obj_desert_room_sound/obj_desert_room_sound.yy",},},
+    {"id":{"name":"obj_fire_ball","path":"objects/obj_fire_ball/obj_fire_ball.yy",},},
     {"id":{"name":"obj_ground_temp","path":"objects/obj_ground_temp/obj_ground_temp.yy",},},
     {"id":{"name":"obj_hatch","path":"objects/obj_hatch/obj_hatch.yy",},},
     {"id":{"name":"obj_icicle","path":"objects/obj_icicle/obj_icicle.yy",},},

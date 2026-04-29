@@ -41,6 +41,7 @@
     {"name":"obj_cutscene","order":37,"path":"objects/obj_cutscene/obj_cutscene.yy",},
     {"name":"obj_desert_bg","order":43,"path":"objects/obj_desert_bg/obj_desert_bg.yy",},
     {"name":"obj_desert_room_sound","order":32,"path":"objects/obj_desert_room_sound/obj_desert_room_sound.yy",},
+    {"name":"obj_fire_ball","order":46,"path":"objects/obj_fire_ball/obj_fire_ball.yy",},
     {"name":"obj_ground_temp","order":8,"path":"objects/obj_ground_temp/obj_ground_temp.yy",},
     {"name":"obj_hatch","order":24,"path":"objects/obj_hatch/obj_hatch.yy",},
     {"name":"obj_icicle","order":13,"path":"objects/obj_icicle/obj_icicle.yy",},
