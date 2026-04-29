@@ -1,3 +1,4 @@
+
 if (instance_exists(obj_astrodude)) && canShoot == true
 {
 	pd = point_distance(obj_astrodude.x, obj_astrodude.y, x, y);
