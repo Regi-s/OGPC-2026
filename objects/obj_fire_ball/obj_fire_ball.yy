@@ -3,6 +3,9 @@
   "%Name":"obj_fire_ball",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":7,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"obj_ground_temp","path":"objects/obj_ground_temp/obj_ground_temp.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"Odirt","path":"objects/Odirt/Odirt.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"Oground","path":"objects/Oground/Oground.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"obj_fire_ball",
@@ -25,9 +28,9 @@
   "physicsShape":1,
   "physicsShapePoints":[
     {"x":0.0,"y":0.0,},
-    {"x":90.0,"y":0.0,},
-    {"x":90.0,"y":90.0,},
-    {"x":0.0,"y":90.0,},
+    {"x":60.0,"y":0.0,},
+    {"x":60.0,"y":60.0,},
+    {"x":0.0,"y":60.0,},
   ],
   "physicsStartAwake":true,
   "properties":[],

@@ -9,7 +9,7 @@ if (instance_exists(obj_astrodude)) && canShoot == true
 		{
 			countdown = countdownrate + random_range (-10, 10);
 			
-			with (instance_create_layer(x,y, "player", Ofire))
+			with (instance_create_layer(x,y, "player", obj_fire_ball))
 			{
 				speed = 4.5
 				image_angle = point_direction(x, y, obj_astrodude.x,obj_astrodude.y) + random_range(-3, 3)
