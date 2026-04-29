@@ -21,8 +21,9 @@ if (keyboard_check_pressed(ord("X")))
 	{
 		global.game_controls = 2
 	}
-	else
+	if (global.game_controls = 2)
 	{
 		global.game_controls = 1
 	}
 }
+	
