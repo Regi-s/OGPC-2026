@@ -4,6 +4,6 @@ grv = 1.11111111
 walksp = 4
 canjump = 0
 
-// 1.75 seconds between shots
-countdownrate = 105;
+// controls seconds/frames between shot
+countdownrate = 310;
 countdown = countdownrate;
