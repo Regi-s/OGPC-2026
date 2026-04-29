@@ -45,6 +45,7 @@
     {"name":"obj_fire_ball","order":45,"path":"objects/obj_fire_ball/obj_fire_ball.yy",},
     {"name":"obj_ground_temp","order":8,"path":"objects/obj_ground_temp/obj_ground_temp.yy",},
     {"name":"obj_hatch","order":24,"path":"objects/obj_hatch/obj_hatch.yy",},
+    {"name":"obj_ice_tile","order":49,"path":"objects/obj_ice_tile/obj_ice_tile.yy",},
     {"name":"obj_icicle_bullet","order":47,"path":"objects/obj_icicle_bullet/obj_icicle_bullet.yy",},
     {"name":"obj_icicle","order":13,"path":"objects/obj_icicle/obj_icicle.yy",},
     {"name":"obj_intro_sound","order":28,"path":"objects/obj_intro_sound/obj_intro_sound.yy",},

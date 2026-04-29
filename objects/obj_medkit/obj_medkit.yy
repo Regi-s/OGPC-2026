@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"SHearts",
-    "path":"sprites/SHearts/SHearts.yy",
+    "name":"spr_medkit",
+    "path":"sprites/spr_medkit/spr_medkit.yy",
   },
   "spriteMaskId":null,
   "visible":true,
