@@ -1,2 +1,2 @@
 volume = 0.4;
-global.game_controls = 1;
+display_volume = 4
