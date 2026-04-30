@@ -55,6 +55,7 @@
     {"id":{"name":"obj_bunny_glass","path":"objects/obj_bunny_glass/obj_bunny_glass.yy",},},
     {"id":{"name":"obj_bunny_room_sound","path":"objects/obj_bunny_room_sound/obj_bunny_room_sound.yy",},},
     {"id":{"name":"obj_bunny_wall","path":"objects/obj_bunny_wall/obj_bunny_wall.yy",},},
+    {"id":{"name":"obj_carrot","path":"objects/obj_carrot/obj_carrot.yy",},},
     {"id":{"name":"obj_coin","path":"objects/obj_coin/obj_coin.yy",},},
     {"id":{"name":"obj_coins_counter","path":"objects/obj_coins_counter/obj_coins_counter.yy",},},
     {"id":{"name":"obj_controller","path":"objects/obj_controller/obj_controller.yy",},},

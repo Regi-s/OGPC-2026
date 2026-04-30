@@ -33,6 +33,7 @@
     {"name":"obj_bunny_glass","order":44,"path":"objects/obj_bunny_glass/obj_bunny_glass.yy",},
     {"name":"obj_bunny_room_sound","order":29,"path":"objects/obj_bunny_room_sound/obj_bunny_room_sound.yy",},
     {"name":"obj_bunny_wall","order":11,"path":"objects/obj_bunny_wall/obj_bunny_wall.yy",},
+    {"name":"obj_carrot","order":50,"path":"objects/obj_carrot/obj_carrot.yy",},
     {"name":"obj_coin","order":38,"path":"objects/obj_coin/obj_coin.yy",},
     {"name":"obj_coins_counter","order":39,"path":"objects/obj_coins_counter/obj_coins_counter.yy",},
     {"name":"obj_controller","order":10,"path":"objects/obj_controller/obj_controller.yy",},

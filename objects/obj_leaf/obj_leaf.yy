@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite29",
-    "path":"sprites/Sprite29/Sprite29.yy",
+    "name":"spr_leaf",
+    "path":"sprites/spr_leaf/spr_leaf.yy",
   },
   "spriteMaskId":null,
   "visible":true,
