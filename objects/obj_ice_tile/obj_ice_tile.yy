@@ -10,8 +10,8 @@
     "path":"folders/Objects.yy",
   },
   "parentObjectId":{
-    "name":"obj_ground_temp",
-    "path":"objects/obj_ground_temp/obj_ground_temp.yy",
+    "name":"Oground",
+    "path":"objects/Oground/Oground.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
