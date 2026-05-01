@@ -1,5 +1,5 @@
 var pd = point_direction(x, y,other.x,other.y)
-if (iframes = true) or (sprite_index = spr_rock_dude_dying)
+if (iframes = true)
 {
 	exit;
 }

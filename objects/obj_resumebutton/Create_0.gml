@@ -1,2 +1,2 @@
 paused = 0;
-global.checkroom = rm_desert_jungle;
+global.checkroom = 1;

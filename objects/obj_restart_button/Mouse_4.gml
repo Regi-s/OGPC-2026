@@ -10,5 +10,5 @@ if (global.checkroom = 3)
 {
 	room_goto(rm_bunny_ball)
 }
-Ocheckpiont.x = 96
-Ocheckpiont.y = 192
+global.checkx = 96
+global.checky= 192

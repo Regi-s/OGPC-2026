@@ -103,3 +103,5 @@ if (global.lives = 0)
 {
 	room_goto(rm_gameover)
 }
+global.checkx = x;
+global.checky = y;
