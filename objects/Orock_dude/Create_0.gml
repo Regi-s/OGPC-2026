@@ -5,5 +5,5 @@ walksp = 4
 canjump = 0
 
 // controls seconds/frames between shot
-countdownrate = 310;
+countdownrate = 200;
 countdown = countdownrate;
