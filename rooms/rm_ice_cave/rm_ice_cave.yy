@@ -76,6 +76,7 @@
     {"name":"inst_1D458CF9","path":"rooms/rm_ice_cave/rm_ice_cave.yy",},
     {"name":"inst_4ED840C4","path":"rooms/rm_ice_cave/rm_ice_cave.yy",},
     {"name":"inst_7EC7E120","path":"rooms/rm_ice_cave/rm_ice_cave.yy",},
+    {"name":"inst_2E9CCB6A","path":"rooms/rm_ice_cave/rm_ice_cave.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -152,6 +153,7 @@
         {"$GMRInstance":"v4","%Name":"inst_1D458CF9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1D458CF9","objectId":{"name":"invisble_block","path":"objects/invisble_block/invisble_block.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":3136.0,"y":640.0,},
         {"$GMRInstance":"v4","%Name":"inst_4ED840C4","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4ED840C4","objectId":{"name":"Obunny","path":"objects/Obunny/Obunny.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":7648.0,"y":448.0,},
         {"$GMRInstance":"v4","%Name":"inst_7EC7E120","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7EC7E120","objectId":{"name":"invisble_block","path":"objects/invisble_block/invisble_block.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":9344.0,"y":192.0,},
+        {"$GMRInstance":"v4","%Name":"inst_2E9CCB6A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2E9CCB6A","objectId":{"name":"obj_ice_room_sound","path":"objects/obj_ice_room_sound/obj_ice_room_sound.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":96.0,"y":288.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":5.0,"animationSpeedType":0,"colour":4294967295,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":true,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":{"name":"spr_ice_caverns","path":"sprites/spr_ice_caverns/spr_ice_caverns.yy",},"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
