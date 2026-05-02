@@ -1,9 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"obj_ice_tile",
+  "%Name":"obj_ice_block",
   "eventList":[],
   "managed":true,
-  "name":"obj_ice_tile",
+  "name":"obj_ice_block",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_ice_tile",
-    "path":"sprites/spr_ice_tile/spr_ice_tile.yy",
+    "name":"spr_ice_block",
+    "path":"sprites/spr_ice_block/spr_ice_block.yy",
   },
   "spriteMaskId":null,
   "visible":true,
